@@ -460,6 +460,7 @@ document.getElementById('menuToggle').addEventListener('click', event => {
   const expanded = menu.classList.toggle('hidden') === false;
   event.currentTarget.setAttribute('aria-expanded', String(expanded));
   updateUiLabels(currentLanguage());
+  if (expanded) requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: 'auto' }));
 });
 const navigationBreakpoint = window.matchMedia('(max-width: 1023px)');
 if (navigationBreakpoint.addEventListener) navigationBreakpoint.addEventListener('change', closeMobileMenu);
