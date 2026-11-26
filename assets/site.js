@@ -461,6 +461,9 @@ document.getElementById('menuToggle').addEventListener('click', event => {
   event.currentTarget.setAttribute('aria-expanded', String(expanded));
   updateUiLabels(currentLanguage());
 });
+const navigationBreakpoint = window.matchMedia('(max-width: 1023px)');
+if (navigationBreakpoint.addEventListener) navigationBreakpoint.addEventListener('change', closeMobileMenu);
+else navigationBreakpoint.addListener(closeMobileMenu);
 
 document.querySelectorAll('.tab-link').forEach(button => {
   button.addEventListener('click', () => {
