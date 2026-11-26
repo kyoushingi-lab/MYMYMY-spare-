@@ -826,7 +826,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .site-footer .text-red-500 { filter:grayscale(1); }
 .site-footer p { letter-spacing:0; }
 
-@media (max-width:1023px) {
+@media (max-width:1023.98px) {
   html { scroll-padding-top:66px; }
   .site-header {
     position:sticky;

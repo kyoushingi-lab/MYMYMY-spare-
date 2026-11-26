@@ -462,7 +462,7 @@ document.getElementById('menuToggle').addEventListener('click', event => {
   updateUiLabels(currentLanguage());
   if (expanded) requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: 'auto' }));
 });
-const navigationBreakpoint = window.matchMedia('(max-width: 1023px)');
+const navigationBreakpoint = window.matchMedia('(max-width: 1023.98px)');
 if (navigationBreakpoint.addEventListener) navigationBreakpoint.addEventListener('change', closeMobileMenu);
 else navigationBreakpoint.addListener(closeMobileMenu);
 
