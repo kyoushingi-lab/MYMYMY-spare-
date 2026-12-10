@@ -490,7 +490,7 @@ main,.site-footer { margin-left:280px; }
 .edu-career-section .card-basic p { margin:0; font-size:16px; }
 .tools-grid {
   display:grid;
-  grid-template-columns:repeat(6,minmax(0,1fr));
+  grid-template-columns:repeat(4,minmax(0,1fr));
   gap:0;
   margin-top:24px;
   border-top:2px solid var(--ink);
@@ -510,6 +510,10 @@ main,.site-footer { margin-left:280px; }
   box-shadow:none;
 }
 .tools-grid .card-basic:last-child { border-right:0; }
+@media (width > 767px) {
+  .tools-grid .card-basic:nth-child(4n) { border-right:0; }
+  .tools-grid .card-basic:nth-child(-n+4) { border-bottom:1px solid var(--line); }
+}
 .tools-grid svg { width:29px; height:29px; margin-bottom:16px; color:var(--ink); }
 .tools-grid p { color:var(--ink); font-size:13px; font-weight:600; }
 
@@ -954,7 +958,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   }
   .tools-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .tools-grid .card-basic:nth-child(3n) { border-right:0; }
-  .tools-grid .card-basic:nth-child(-n+3) { border-bottom:1px solid var(--line); }
+  .tools-grid .card-basic:nth-child(-n+6) { border-bottom:1px solid var(--line); }
   .tools-grid .card-basic { min-height:124px; padding:16px 4px; }
   .tools-grid p { font-size:11px; }
   #me-basic > .section-title { margin-bottom:34px; }
