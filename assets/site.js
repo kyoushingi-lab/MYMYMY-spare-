@@ -38,7 +38,7 @@ const i18n = {
       role:{gd:"グラフィックデザイナー",ep:"イベント企画",pm:"ゲームプロジェクトマネージャー",op:"ゲーム運営",qa:"ゲームQA"},
       yahiro:{title: "2021–2022 八紘電機株式会社",catalog:"会社カタログ",pamphlet:"会社パンフレット",case:"会社制作事例"},
       ctw:{title: "2022–2023 CTW株式会社",kantai:"艦隊少女（サービス終了）",yamato:"宇宙戦艦ヤマト 未来への航路",ginei:"銀河英雄伝説 戦いの輪舞曲",wixoss:"ウィクロスマルチバース",seirei:"精霊幻想記アナザーテイル",kpi:"ギフト販売によるKPIの大幅な増加",event:"イベント企画と実行における成功事例"},
-      yostar:{title: "2023–現在 株式会社Yostar",qaCases:"アズールレーン QAテストケース（中国語）",calc:"アズールレーン ダメージ計算機（中国語）",codexAcceptance:"Codexを活用した検収ツール"}
+      yostar:{title: "2023–現在 株式会社Yostar",qaCases:"アズールレーン QAテストケース（中国語）",calc:"アズールレーン ダメージ計算機（中国語）",codexAcceptance:"Codexを活用した検収ツール",codexAcceptanceSummary:"ゲームQAと資料整理に活用した7つのツール。スキン価格照合と検収スクリプトの事例を掲載。"}
     },
     portfolio:{
       title:"作品一覧",
@@ -116,7 +116,7 @@ const i18n = {
       role:{gd:"Graphic Designer",ep:"Event Planner",pm:"Game Project Manager",op:"Game Operation",qa:"Game QA Specialist"},
       yahiro:{title: "2021–2022 Yahiro Electric Co., Ltd.",catalog:"Company Catalog（Japanese）",pamphlet:"Company Pamphlet（Japanese）",case:"Corporate Production Projects"},
       ctw:{title: "2022–2023 CTW Inc.",kantai:"Fleet Girls (Service Ended)",yamato:"Space Battleship Yamato: Voyage to the Future",ginei:"Legend of the Galactic Heroes",wixoss:"WIXOSS Multiverse",seirei:"Seirei Gensouki Another Tale",kpi:"Significant KPI Growth via Gifts",event:"Successful Event Planning & Execution"},
-      yostar:{title: "2023–Present Yostar Inc.",qaCases:"Azurlane QA Test Case（Chinese）",calc:"Azurlane Damage Calculator（Chinese）",codexAcceptance:"Acceptance Testing Tool Built with Codex"}
+      yostar:{title: "2023–Present Yostar Inc.",qaCases:"Azurlane QA Test Case（Chinese）",calc:"Azurlane Damage Calculator（Chinese）",codexAcceptance:"Acceptance Testing Tool Built with Codex",codexAcceptanceSummary:"Seven tools for game QA and data preparation, with case studies in skin price checking and acceptance testing."}
     },
     portfolio:{
       title:"Portfolio",
@@ -194,7 +194,7 @@ const i18n = {
       role:{gd:"平面设计",ep:"展会企划",pm:"游戏项目经理",op:"游戏运营",qa:"游戏QA"},
       yahiro:{title: "2021–2022 八纮电器株式会社",catalog:"公司产品目录设计（日文）",pamphlet:"公司宣传册设计（日文）",case:"公司制作案例"},
       ctw:{title: "2022–2023 CTW 株式会社",kantai:"舰队少女（已关服）",yamato:"宇宙战舰大和号：迈向未来的航路",ginei:"银河英雄传说",wixoss:"WIXOSS 多元宇宙",seirei:"精灵幻想记 Another Tale",kpi:"游戏礼包策划案例",event:"游戏活动策划案例"},
-      yostar:{title: "2023–至今 株式会社Yostar",qaCases:"Azurlane QA测试用例",calc:"Azurlane 伤害计算器",codexAcceptance:"使用Codex制作的验收工具"}
+      yostar:{title: "2023–至今 株式会社Yostar",qaCases:"Azurlane QA测试用例",calc:"Azurlane 伤害计算器",codexAcceptance:"使用Codex制作的验收工具",codexAcceptanceSummary:"七项游戏 QA 与资料整理工具，附皮肤价格核对和验收脚本两个案例。"}
     },
     portfolio:{
       title:"个人作品一览",
