@@ -9,7 +9,6 @@
   --ink:#111110;
   --muted:#111110;
   --type-body:18px;
-  --type-section:30px;
   --type-subhead:22px;
   --line:#c9c9c3;
   --line-strong:#777772;
@@ -1049,7 +1048,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .creator-site #tab-works #oshigoods > .section-title,
 .creator-site #tab-works #oshigoods .subsection-title {
   color:var(--ink);
-  font-size:var(--type-section);
   line-height:1.4;
 }
 .travel-section > .mb-6 {
@@ -1063,8 +1061,37 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 @media (max-width:767px) {
   :root {
     --type-body:17px;
-    --type-section:26px;
     --type-subhead:20px;
   }
 }
 #contact > div > div > a { margin:0; }
+
+/* Content heading hierarchy across the portfolio pages. */
+:root {
+  --portfolio-font: 'Noto Sans JP', Inter, sans-serif;
+  --heading-section-size: 1.875rem;
+  --heading-subsection-size: 1.5rem;
+}
+html:lang(en) { --portfolio-font: Inter, 'Noto Sans JP', sans-serif; }
+html:lang(zh) { --portfolio-font: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+html:lang(ko) { --portfolio-font: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
+html:lang(ko) body { font-family: var(--portfolio-font); }
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) :is(.heading-section, .heading-subsection, .heading-cover, .heading-card, .heading-company, .heading-role, .heading-tool) {
+  font-family: var(--portfolio-font);
+}
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) .heading-section { font-size: var(--heading-section-size); font-weight: 700; line-height: 1.25; }
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) .heading-subsection { font-size: var(--heading-subsection-size); font-weight: 700; line-height: 1.35; }
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) .heading-card { font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) .heading-company { font-size: 1rem; font-weight: 700; line-height: 1.375; }
+.creator-site :is(#tab-home, #tab-about, #tab-works, #tab-contact) :is(.heading-role, .heading-tool) { font-size: 1rem; font-weight: 600; line-height: 1.4; }
+html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .heading-card, .heading-company, .heading-role) {
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+@media (max-width: 767px) {
+  :root { --heading-section-size: 1.75rem; --heading-subsection-size: 1.375rem; }
+}
+
+@media (max-width: 380px) {
+  .creator-site .lang-btn { width: 36px; min-width: 36px; }
+}
