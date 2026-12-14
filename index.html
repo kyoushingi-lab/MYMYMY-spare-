@@ -10,7 +10,7 @@
   <!-- Tailwind & libs -->
   
   
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css" rel="stylesheet"/>
   <script defer src="https://unpkg.com/lucide@0.468.0"></script>
@@ -35,9 +35,10 @@
     <div class="nav-controls flex items-center space-x-3">
       <!-- 语言切换 -->
       <div class="lang-switch">
-        <button class="lang-btn" data-lang="ja">JA</button>
-        <button class="lang-btn" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="zh">ZH</button>
+        <button class="lang-btn" data-lang="ja" type="button" aria-pressed="false">JA</button>
+        <button class="lang-btn" data-lang="en" type="button" aria-pressed="false">EN</button>
+        <button class="lang-btn" data-lang="zh" type="button" aria-pressed="false">ZH</button>
+        <button type="button" class="lang-btn" data-lang="ko" lang="ko" aria-label="한국어" aria-pressed="false">KO</button>
       </div>
       <!-- 夜间模式按钮 -->
       <button id="darkToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" class="ml-1"><i data-lucide="moon" class="w-6 h-6 text-gray-600 dark:text-gray-200"></i></button>
@@ -74,7 +75,7 @@
     <!-- 首页 Projects -->
     <section id="home-projects" class="bg-white dark:bg-gray-900 py-10">
       <div class="max-w-6xl mx-auto px-6">
-        <h2 class="section-title" data-i18n="home.projectsTitle">プロジェクト一覧</h2>
+        <h2 class="heading-section section-title" data-i18n="home.projectsTitle">プロジェクト一覧</h2>
         <div class="projects-marquee pt-4">
           <div class="projects-track">
             <!-- 第一轮 -->
@@ -86,7 +87,7 @@
                  data-href-zh="https://g123.jp/news/kantai?lang=zh" target="_blank" rel="noopener noreferrer">
                 <img src="images/ctw_kantai.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.kantai">艦隊少女（サービス終了）</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.kantai">艦隊少女（サービス終了）</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.company">2022.08–2023.08 CTW株式会社</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.role">ゲームPM · 運営 · QA</p>
                 </div>
@@ -101,7 +102,7 @@
                  data-href-zh="https://g123.jp/game/yamato?lang=zh" target="_blank" rel="noopener noreferrer">
                 <img src="images/ctw_yamato.jpg" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.yamato">宇宙戦艦ヤマト 未来への航路</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.yamato">宇宙戦艦ヤマト 未来への航路</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.company">2022.08–2023.08 CTW株式会社</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.role">ゲームPM · 運営 · QA</p>
                 </div>
@@ -116,7 +117,7 @@
                  data-href-zh="https://g123.jp/game/ginei?lang=zh" target="_blank" rel="noopener noreferrer">
                 <img src="images/ctw_ginei.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.ginei">銀河英雄伝説 戦いの輪舞曲</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.ginei">銀河英雄伝説 戦いの輪舞曲</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.company">2022.08–2023.08 CTW株式会社</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.role">ゲームPM · 運営 · QA</p>
                 </div>
@@ -131,7 +132,7 @@
                  data-href-zh="https://g123.jp/game/wixoss?lang=zh" target="_blank" rel="noopener noreferrer">
                 <img src="images/ctw_wixoss.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.wixoss">ウィクロスマルチバース</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.wixoss">ウィクロスマルチバース</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.company">2022.08–2023.08 CTW株式会社</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.role">ゲームPM · 運営 · QA</p>
                 </div>
@@ -146,7 +147,7 @@
                  data-href-zh="https://g123.jp/game/seirei?lang=zh" target="_blank" rel="noopener noreferrer">
                 <img src="images/ctw_seirei.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.seirei">精霊幻想記アナザーテイル</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="works.ctw.seirei">精霊幻想記アナザーテイル</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.company">2022.08–2023.08 CTW株式会社</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.ctw.role">ゲームPM · 運営 · QA</p>
                 </div>
@@ -161,7 +162,7 @@
                  data-href-zh="https://www.azurlane.jp/" target="_blank" rel="noopener noreferrer">
                 <img src="images/azurlane-home.png" alt="" class="w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
                 <div class="p-2 text-left">
-                  <p class="project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="home.projects.yostar.title">アズールレーン</p>
+                  <p class="heading-card project-title font-semibold text-gray-900 dark:text-gray-100" data-i18n="home.projects.yostar.title">アズールレーン</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.yostar.company">2023.09–現在 株式会社Yostar</p>
                   <p class="text-[11px] text-gray-500 dark:text-gray-400 leading-tight" data-i18n="home.projects.yostar.role">ゲームQA</p>
                 </div>
@@ -180,7 +181,7 @@
 
       <!-- 自己紹介 -->
       <section id="about" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="about.title">自己紹介</h2>
+        <h2 class="heading-cover section-title" data-i18n="about.title">自己紹介</h2>
 
         <div class="about-layout grid md:grid-cols-3 gap-10 items-center mt-6">
           <div class="about-profile md:col-span-1 text-center space-y-4">
@@ -203,7 +204,7 @@
       <!-- 学历・職歴 -->
       <section class="px-6 md:px-0 edu-career-section">
         <!-- 学历 -->
-        <h3 class="subsection-title mt-6" data-i18n="about.edu">学歴</h3>
+        <h3 class="heading-subsection subsection-title mt-6" data-i18n="about.edu">学歴</h3>
         <div class="space-y-3 mt-2">
           <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
             <span class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold whitespace-nowrap shrink-0">2019.04–2021.03</span>
@@ -212,32 +213,32 @@
         </div>
 
         <!-- 職歴 -->
-        <h3 class="subsection-title mt-6" data-i18n="about.career">職歴</h3>
+        <h3 class="heading-subsection subsection-title mt-6" data-i18n="about.career">職歴</h3>
         <div class="space-y-3 mt-2">
           <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
             <span class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36">2021.04–2022.06</span>
             <div class="min-w-0">
-              <h4 class="text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job1">八紘電機株式会社</h4>
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job1">八紘電機株式会社</h4>
               <div class="mt-1 text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300" data-i18n="about.job1Desc">照明案件の進行管理、中国工場との調整、販促物の制作</div>
             </div>
           </div>
           <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
             <span class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36">2022.08–2023.08</span>
             <div class="min-w-0">
-              <h4 class="text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job2">CTW株式会社</h4>
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job2">CTW株式会社</h4>
               <div class="mt-1 text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300" data-i18n="about.job2Desc">ゲーム運営・PM、イベントとパック販売の企画、KPI分析、開発・社内チームとの調整</div>
             </div>
           </div>
           <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
             <span class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36" data-i18n="about.job3Period">2023.09–現在</span>
             <div class="min-w-0">
-              <h4 class="text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job3">株式会社Yostar</h4>
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.job3">株式会社Yostar</h4>
               <div class="mt-1 text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300" data-i18n="about.job3Desc">ゲームQA担当（週次アップデートの受入テスト）</div>
             </div>
           </div>
         </div>
 
-        <h3 class="subsection-title mt-6" data-i18n="about.certTitle">語学資格</h3>
+        <h3 class="heading-subsection subsection-title mt-6" data-i18n="about.certTitle">語学資格</h3>
         <div class="space-y-3 mt-2">
           <div class="card-basic flex items-start p-4 bg-white dark:bg-gray-800 rounded-lg">
             <p class="font-medium leading-relaxed col-span-full" data-i18n="about.eduCert">日本語能力試験（JLPT）N1</p>
@@ -247,46 +248,46 @@
 
       <!-- 使用ツール -->
       <section id="tools" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="tools.title">使用ツール</h2>
+        <h2 class="heading-section section-title" data-i18n="tools.title">使用ツール</h2>
         <div class="tools-grid text-center">
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="image" class="w-10 h-10 mx-auto mb-3 text-[#31A8FF]"></i>
-            <p class="font-semibold">Photoshop</p>
+            <p class="heading-tool font-semibold">Photoshop</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="star" class="w-10 h-10 mx-auto mb-3 text-[#FF9A00]"></i>
-            <p class="font-semibold">Illustrator</p>
+            <p class="heading-tool font-semibold">Illustrator</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="type" class="w-10 h-10 mx-auto mb-3 text-[#8A2BE2]"></i>
-            <p class="font-semibold">Aegisub</p>
+            <p class="heading-tool font-semibold">Aegisub</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="file-text" class="w-10 h-10 mx-auto mb-3 text-[#2B579A]"></i>
-            <p class="font-semibold">Word</p>
+            <p class="heading-tool font-semibold">Word</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="presentation" class="w-10 h-10 mx-auto mb-3 text-[#D24726]"></i>
-            <p class="font-semibold">PowerPoint</p>
+            <p class="heading-tool font-semibold">PowerPoint</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="table" class="w-10 h-10 mx-auto mb-3 text-[#217346]"></i>
-            <p class="font-semibold">Excel</p>
+            <p class="heading-tool font-semibold">Excel</p>
           </div>
           <div class="card-basic p-6 bg-white dark:bg-gray-800 rounded-xl">
             <i data-lucide="terminal" class="w-10 h-10 mx-auto mb-3" aria-hidden="true"></i>
-            <p class="font-semibold">Codex</p>
+            <p class="heading-tool font-semibold">Codex</p>
           </div>
         </div>
       </section>
 
       <!-- 了解我：猫咪 + 旅行 -->
       <section id="me-basic" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="me.title">私について</h2>
+        <h2 class="heading-section section-title" data-i18n="me.title">私について</h2>
 
         <!-- 猫 -->
         <div class="mb-12 mt-4">
-          <h3 class="subsection-title" data-i18n="me.cat.section">猫</h3>
+          <h3 class="heading-subsection subsection-title" data-i18n="me.cat.section">猫</h3>
 
           <div class="cat-layout grid md:grid-cols-2 gap-8 items-start mt-4">
             <div class="swiper w-full h-80 rounded-lg card-basic">
@@ -302,7 +303,7 @@
             </div>
 
             <div class="card-basic bg-white dark:bg-gray-800 rounded-xl p-6 space-y-4">
-              <h4 class="text-xl font-bold text-indigo-600 dark:text-indigo-400" data-i18n="me.cat.name">ネリネ (Nerine)</h4>
+              <h4 class="heading-card text-xl font-bold text-indigo-600 dark:text-indigo-400" data-i18n="me.cat.name">ネリネ (Nerine)</h4>
 
               <ul class="space-y-2 text-sm leading-relaxed">
                 <li>
@@ -330,7 +331,7 @@
 
         <!-- 旅行 -->
         <div class="travel-section mb-12">
-          <h3 class="subsection-title" data-i18n="me.travel.title">旅行</h3>
+          <h3 class="heading-subsection subsection-title" data-i18n="me.travel.title">旅行</h3>
           <div class="mb-6">
             <div class="swiper w-full h-72 rounded-lg card-basic">
               <div class="swiper-wrapper">
@@ -355,43 +356,43 @@
 
       <!-- 实绩 -->
       <section id="works" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="works.title">実績一覧</h2>
+        <h2 class="heading-cover section-title" data-i18n="works.title">実績一覧</h2>
 
         <div class="work-groups space-y-12 mt-4">
 
           <!-- 八紘電機 -->
           <div>
-            <h3 class="subsection-title" data-i18n="works.yahiro.title">2021.04–2022.06 八紘電機株式会社</h3>
+            <h3 class="heading-subsection subsection-title" data-i18n="works.yahiro.title">2021.04–2022.06 八紘電機株式会社</h3>
 
             <details class="mb-6" open>
-              <summary class="cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.gd">グラフィックデザイナー</summary>
+              <summary class="heading-role cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.gd">グラフィックデザイナー</summary>
               <div class="work-grid grid md:grid-cols-3 gap-6 mt-4">
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://drive.google.com/file/d/1aWW4SiwCUDK8FGguC-LIVNoTABj5q201/view?usp=drive_link"
                    data-link-en="https://drive.google.com/file/d/1aWW4SiwCUDK8FGguC-LIVNoTABj5q201/view?usp=drive_link"
                    data-link-zh="https://drive.google.com/file/d/1aWW4SiwCUDK8FGguC-LIVNoTABj5q201/view?usp=drive_link">
                   <img src="images/yahiro_design1.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async">
-                  <p class="font-semibold text-center" data-i18n="works.yahiro.catalog">会社カタログ</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yahiro.catalog">会社カタログ</p>
                 </a>
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://drive.google.com/file/d/1eYd87OIsM2YriO2sOBLkEI-Gc0UjgQQY/view?usp=drive_link"
                    data-link-en="https://drive.google.com/file/d/1eYd87OIsM2YriO2sOBLkEI-Gc0UjgQQY/view?usp=drive_link"
                    data-link-zh="https://drive.google.com/file/d/1eYd87OIsM2YriO2sOBLkEI-Gc0UjgQQY/view?usp=drive_link">
                   <img src="images/yahiro_design2.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async">
-                  <p class="font-semibold text-center" data-i18n="works.yahiro.pamphlet">会社パンフレット</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yahiro.pamphlet">会社パンフレット</p>
                 </a>
               </div>
             </details>
 
             <details class="mb-6" open>
-              <summary class="cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.ep">イベント企画</summary>
+              <summary class="heading-role cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.ep">イベント企画</summary>
               <div class="work-grid grid md:grid-cols-3 gap-6 mt-4">
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://drive.google.com/file/d/105B7EzpLmAPlZHYhTZ3IOCx67rGuOO-H/view?usp=drive_link"
                    data-link-en="https://drive.google.com/file/d/1n8MVSPdsWKTOwMza81-0vFj3XnsPUL3_/view?usp=drive_link"
                    data-link-zh="https://drive.google.com/file/d/1fgDihuhetkbLAS6hPFTLXrlIyvK9GUBh/view?usp=drive_link">
                   <img src="images/yahiro_event.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async">
-                  <p class="font-semibold text-center" data-i18n="works.yahiro.case">会社制作事例</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yahiro.case">会社制作事例</p>
                 </a>
               </div>
             </details>
@@ -399,11 +400,11 @@
 
           <!-- CTW -->
           <div>
-            <h3 class="subsection-title" data-i18n="works.ctw.title">2022.08–2023.08 CTW株式会社</h3>
+            <h3 class="heading-subsection subsection-title" data-i18n="works.ctw.title">2022.08–2023.08 CTW株式会社</h3>
 
             <!-- ゲームプロジェクトマネージャー -->
             <details class="mb-6" open>
-              <summary class="cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.pm">ゲームプロジェクトマネージャー</summary>
+              <summary class="heading-role cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.pm">ゲームプロジェクトマネージャー</summary>
               <div class="work-grid grid md:grid-cols-3 gap-6 mt-4">
                 <!-- 艦隊少女 -->
                 <a href="https://g123.jp/news/kantai?lang=ja" class="i18n-href card-basic block overflow-hidden"
@@ -411,7 +412,7 @@
                    data-href-en="https://g123.jp/news/kantai?lang=en"
                    data-href-zh="https://g123.jp/news/kantai?lang=zh" target="_blank" rel="noopener noreferrer">
                   <img src="images/ctw_kantai.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.kantai">艦隊少女（サービス終了）</p>
+                  <p class="heading-card text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.kantai">艦隊少女（サービス終了）</p>
                 </a>
                 <!-- 宇宙戦艦ヤマト 未来への航路 -->
                 <a href="https://g123.jp/game/yamato?lang=ja" class="i18n-href card-basic block overflow-hidden"
@@ -419,7 +420,7 @@
                    data-href-en="https://g123.jp/game/yamato?lang=en"
                    data-href-zh="https://g123.jp/game/yamato?lang=zh" target="_blank" rel="noopener noreferrer">
                   <img src="images/ctw_yamato.jpg" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.yamato">宇宙戦艦ヤマト 未来への航路</p>
+                  <p class="heading-card text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.yamato">宇宙戦艦ヤマト 未来への航路</p>
                 </a>
                 <!-- 銀河英雄伝説 戦いの輪舞曲 -->
                 <a href="https://g123.jp/game/ginei?lang=ja" class="i18n-href card-basic block overflow-hidden"
@@ -427,7 +428,7 @@
                    data-href-en="https://g123.jp/game/ginei?lang=en"
                    data-href-zh="https://g123.jp/game/ginei?lang=zh" target="_blank" rel="noopener noreferrer">
                   <img src="images/ctw_ginei.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.ginei">銀河英雄伝説 戦いの輪舞曲</p>
+                  <p class="heading-card text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.ginei">銀河英雄伝説 戦いの輪舞曲</p>
                 </a>
                 <!-- ウィクロスマルチバース -->
                 <a href="https://g123.jp/game/wixoss?lang=ja" class="i18n-href card-basic block overflow-hidden"
@@ -435,7 +436,7 @@
                    data-href-en="https://g123.jp/game/wixoss?lang=en"
                    data-href-zh="https://g123.jp/game/wixoss?lang=zh" target="_blank" rel="noopener noreferrer">
                   <img src="images/ctw_wixoss.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.wixoss">ウィクロスマルチバース</p>
+                  <p class="heading-card text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.wixoss">ウィクロスマルチバース</p>
                 </a>
                 <!-- 精霊幻想記アナザーテイル -->
                 <a href="https://g123.jp/game/seirei?lang=ja" class="i18n-href card-basic block overflow-hidden"
@@ -443,28 +444,28 @@
                    data-href-en="https://g123.jp/game/seirei?lang=en"
                    data-href-zh="https://g123.jp/game/seirei?lang=zh" target="_blank" rel="noopener noreferrer">
                   <img src="images/ctw_seirei.png" alt="" class="game-poster w-full object-cover rounded-t-[16px]" style="aspect-ratio:600/1138;" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.seirei">精霊幻想記アナザーテイル</p>
+                  <p class="heading-card text-center font-semibold p-2 bg-gray-50 dark:bg-gray-700" data-i18n="works.ctw.seirei">精霊幻想記アナザーテイル</p>
                 </a>
               </div>
             </details>
 
             <!-- ゲーム運営 -->
             <details class="mb-6" open>
-              <summary class="cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.op">ゲーム運営</summary>
+              <summary class="heading-role cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.op">ゲーム運営</summary>
               <div class="work-grid grid md:grid-cols-3 gap-6 mt-4">
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://drive.google.com/file/d/1Gf_nrrbmCQT2N5nIlAf48qYRRYandxsW/view?usp=drive_link"
                    data-link-en="https://drive.google.com/file/d/11he4c7U9pXixkHvpzYWubbx9tGZEYvhi/view?usp=drive_link"
                    data-link-zh="https://drive.google.com/file/d/1eysFGq5zlpgJaWAlCxfzGA-XFToH3guQ/view?usp=drive_link">
                   <img src="images/ctw_game1.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="font-semibold text-center" data-i18n="works.ctw.kpi">ギフト販売によるKPIの大幅な増加</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.ctw.kpi">ギフト販売によるKPIの大幅な増加</p>
                 </a>
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://drive.google.com/file/d/1xv6WF43d-bgWQIg7iHVD2GaClt37v6He/view?usp=drive_link"
                    data-link-en="https://drive.google.com/file/d/1PdAU5H5puU5_5z88h1p-fJ9u0wRLuhBM/view?usp=drive_link"
                    data-link-zh="https://drive.google.com/file/d/12e5tAGpP7HwcAdG6BJvHa9M5vWRc7z9B/view?usp=drive_link">
                   <img src="images/ctw_game2.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async" width="600" height="1138">
-                  <p class="font-semibold text-center" data-i18n="works.ctw.event">イベント企画と実行における成功事例</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.ctw.event">イベント企画と実行における成功事例</p>
                 </a>
               </div>
             </details>
@@ -472,31 +473,31 @@
 
           <!-- Yostar -->
           <div>
-            <h3 class="subsection-title" data-i18n="works.yostar.title">2023.09–現在 株式会社Yostar</h3>
+            <h3 class="heading-subsection subsection-title" data-i18n="works.yostar.title">2023.09–現在 株式会社Yostar</h3>
 
             <details class="mb-6" open>
-              <summary class="cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.qa">ゲームQA</summary>
+              <summary class="heading-role cursor-pointer font-medium text-gray-800 dark:text-gray-200" data-i18n="works.role.qa">ゲームQA</summary>
               <div class="work-grid grid md:grid-cols-3 gap-6 mt-4">
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://docs.google.com/spreadsheets/d/19C02X-HV6lsJRzRN_Bu52m--RgqSJ8LLLgM6fZoFfWk/edit?usp=sharing"
                    data-link-en="https://docs.google.com/spreadsheets/d/19C02X-HV6lsJRzRN_Bu52m--RgqSJ8LLLgM6fZoFfWk/edit?usp=sharing"
                    data-link-zh="https://docs.google.com/spreadsheets/d/19C02X-HV6lsJRzRN_Bu52m--RgqSJ8LLLgM6fZoFfWk/edit?usp=sharing">
                   <img src="images/a-qa.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async">
-                  <p class="font-semibold text-center" data-i18n="works.yostar.qaCases">アズールレーン QAテストケース（中国語）</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yostar.qaCases">アズールレーン QAテストケース（中国語）</p>
                 </a>
                 <a href="#" class="pdf-link card-basic block p-4"
                    data-link-ja="https://kyoushingi-lab.github.io/Azurlane-damage-calc/"
                    data-link-en="https://kyoushingi-lab.github.io/Azurlane-damage-calc/"
                    data-link-zh="https://kyoushingi-lab.github.io/Azurlane-damage-calc/">
                   <img src="images/a-calc.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async">
-                  <p class="font-semibold text-center" data-i18n="works.yostar.calc">アズールレーン ダメージ計算機（中国語）</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yostar.calc">アズールレーン ダメージ計算機（中国語）</p>
                 </a>
                 <a href="https://docs.google.com/spreadsheets/d/1xtqzRt3AtjUgUp3fH1h7AesT6325qt5hdAQIhIplUOg/edit?gid=1636601495#gid=1636601495" class="i18n-href card-basic block p-4"
                    data-href-ja="https://docs.google.com/spreadsheets/d/1xtqzRt3AtjUgUp3fH1h7AesT6325qt5hdAQIhIplUOg/edit?gid=1636601495#gid=1636601495"
                    data-href-en="https://docs.google.com/spreadsheets/d/1xtqzRt3AtjUgUp3fH1h7AesT6325qt5hdAQIhIplUOg/edit?gid=1001275174#gid=1001275174"
                    data-href-zh="https://docs.google.com/spreadsheets/d/1xtqzRt3AtjUgUp3fH1h7AesT6325qt5hdAQIhIplUOg/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer">
                   <img src="images/codex-acceptance-tool.png" alt="" class="document-preview w-full h-32 object-contain mb-3 rounded" loading="lazy" decoding="async" width="1536" height="1024">
-                  <p class="font-semibold text-center" data-i18n="works.yostar.codexAcceptance">Codexを活用した検収ツール</p>
+                  <p class="heading-card font-semibold text-center" data-i18n="works.yostar.codexAcceptance">Codexを活用した検収ツール</p>
                 </a>
               </div>
             </details>
@@ -507,8 +508,8 @@
 
       <!-- 作品展示（FLOWERS） -->
       <section id="portfolio" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="portfolio.title">作品一覧</h2>
-        <h3 class="subsection-title" data-i18n="portfolio.flowersTitle">PCゲーム『FLOWERS・四季』日中翻訳プロジェクト</h3>
+        <h2 class="heading-section section-title" data-i18n="portfolio.title">作品一覧</h2>
+        <h3 class="heading-subsection subsection-title" data-i18n="portfolio.flowersTitle">PCゲーム『FLOWERS・四季』日中翻訳プロジェクト</h3>
 
         <div class="grid grid-cols-1 mb-6 mt-3">
           <a href="https://drive.google.com/file/d/1qFWPrr3cwu3SY2jfY9LDBE6cK6Uw7OpX/view?usp=drive_link" class="i18n-href portfolio-card card-basic p-4"
@@ -517,7 +518,7 @@
              data-href-en="https://drive.google.com/file/d/1C9Gti4wPzKjLVx6J7dIap_HG9BNLn08T/view?usp=drive_link"
              data-href-zh="https://drive.google.com/file/d/1U0fy3uZ3fnREzgYJOVg2KMJfbnSarsw-/view?usp=drive_link">
             <img src="images/flowers-pdf-preview.png" class="document-preview w-full h-56 object-cover rounded-lg mb-3" alt="" loading="lazy" decoding="async">
-            <h4 class="font-semibold text-lg" data-i18n="portfolio.plan">FLOWERS ローカライズ企画書</h4>
+            <h4 class="heading-card font-semibold text-lg" data-i18n="portfolio.plan">FLOWERS ローカライズ企画書</h4>
             <p class="text-sm" data-i18n="portfolio.planDesc">プロジェクト背景と翻訳の方向性。</p>
           </a>
         </div>
@@ -528,7 +529,7 @@
             <img src="images/flowers-weibo-avatar.png" alt="Weibo"
                  class="w-20 h-20 rounded-full object-cover border border-gray-300 dark:border-gray-600 mr-4" loading="lazy" decoding="async">
             <div>
-              <h4 class="font-semibold text-lg text-indigo-600 dark:text-indigo-400" data-i18n="portfolio.flowers.weiboTitle">「聖アングレカム学院」（Weibo）</h4>
+              <h4 class="heading-card font-semibold text-lg text-indigo-600 dark:text-indigo-400" data-i18n="portfolio.flowers.weiboTitle">「聖アングレカム学院」（Weibo）</h4>
               <p class="text-sm text-gray-600 dark:text-gray-300" data-i18n="portfolio.flowers.weiboDesc">公式と連携し、中国語圏向けのアカウント運営と情報発信を担当しています。</p>
             </div>
           </a>
@@ -538,14 +539,14 @@
           <a href="https://store.steampowered.com/app/452440/Flowers_Le_volume_sur_printemps/" target="_blank" rel="noopener noreferrer"
              class="portfolio-card card-basic p-4">
             <img src="https://cdn.akamai.steamstatic.com/steam/apps/452440/header.jpg" class="steam-cover w-full h-56 object-cover rounded-lg mb-3" alt="" loading="lazy" decoding="async">
-            <h4 class="font-semibold text-lg">Flowers -Le volume sur printemps-</h4>
+            <h4 class="heading-card font-semibold text-lg">Flowers -Le volume sur printemps-</h4>
             <p class="text-sm multiline-i18n" data-i18n="portfolio.flowers.spring">FLOWERS シリーズ第1作「春篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。</p>
           </a>
 
           <a href="https://store.steampowered.com/app/858940/Flowers_Le_volume_sur_ete/" target="_blank" rel="noopener noreferrer"
              class="portfolio-card card-basic p-4">
             <img src="https://cdn.akamai.steamstatic.com/steam/apps/858940/header.jpg" class="steam-cover w-full h-56 object-cover rounded-lg mb-3" alt="" loading="lazy" decoding="async">
-            <h4 class="font-semibold text-lg">Flowers -Le volume sur été-</h4>
+            <h4 class="heading-card font-semibold text-lg">Flowers -Le volume sur été-</h4>
             <p class="text-sm multiline-i18n" data-i18n="portfolio.flowers.summer">FLOWERS シリーズ第2作「夏篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。</p>
           </a>
         </div>
@@ -554,14 +555,14 @@
           <a href="https://store.steampowered.com/app/1238730/Flowers_Le_volume_sur_automne/" target="_blank" rel="noopener noreferrer"
              class="portfolio-card card-basic p-4">
             <img src="https://cdn.akamai.steamstatic.com/steam/apps/1238730/header.jpg" class="steam-cover w-full h-56 object-cover rounded-lg mb-3" alt="" loading="lazy" decoding="async">
-            <h4 class="font-semibold text-lg">Flowers -Le volume sur automne-</h4>
+            <h4 class="heading-card font-semibold text-lg">Flowers -Le volume sur automne-</h4>
             <p class="text-sm multiline-i18n" data-i18n="portfolio.flowers.autumn">FLOWERS シリーズ第3作「秋篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。</p>
           </a>
 
           <a href="https://store.steampowered.com/app/1921560/Flowers_Le_volume_sur_hiver/" target="_blank" rel="noopener noreferrer"
              class="portfolio-card card-basic p-4">
             <img src="https://cdn.akamai.steamstatic.com/steam/apps/1921560/header.jpg" class="steam-cover w-full h-56 object-cover rounded-lg mb-3" alt="" loading="lazy" decoding="async">
-            <h4 class="font-semibold text-lg">Flowers -Le volume sur hiver-</h4>
+            <h4 class="heading-card font-semibold text-lg">Flowers -Le volume sur hiver-</h4>
             <p class="text-sm multiline-i18n" data-i18n="portfolio.flowers.winter">FLOWERS シリーズ最終作「冬篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。</p>
           </a>
         </div>
@@ -571,7 +572,7 @@
       <section id="oshigoods" class="px-6 md:px-0">
         <!-- 推し活 -->
         <div class="mb-12 mt-4">
-          <h3 class="subsection-title" data-i18n="me.oshikatsu.title">推し活</h3>
+          <h3 class="heading-subsection subsection-title" data-i18n="me.oshikatsu.title">推し活</h3>
 
           <div class="grid grid-cols-1 mb-6 mt-3">
             <a href="https://weibo.com/u/6885862594" class="i18n-href portfolio-card card-basic flex items-center p-4"
@@ -582,7 +583,7 @@
               <img src="images/yurika-weibo-avatar.jpg" alt="Weibo"
                    class="w-20 h-20 rounded-full object-cover border border-gray-300 dark:border-gray-600 mr-4" loading="lazy" decoding="async">
               <div>
-                <h4 class="font-semibold text-lg text-indigo-600 dark:text-indigo-400" data-i18n="me.oshikatsu.weiboTitle">「中村ゆりか中国語日記」（Weibo）</h4>
+                <h4 class="heading-card font-semibold text-lg text-indigo-600 dark:text-indigo-400" data-i18n="me.oshikatsu.weiboTitle">「中村ゆりか中国語日記」（Weibo）</h4>
                 <p class="text-sm text-gray-600 dark:text-gray-300" data-i18n="me.oshikatsu.weiboDesc">非公式のファンアカウントです。主要メンバーとして運営に参加し、翻訳や応援活動の情報を発信しています。</p>
               </div>
             </a>
@@ -595,7 +596,7 @@
                data-href-en="https://drive.google.com/file/d/1SY2lzz5mwrWwvw--3Tq-qBQVU8PNlo79/view?usp=drive_link"
                data-href-zh="https://drive.google.com/file/d/1SY2lzz5mwrWwvw--3Tq-qBQVU8PNlo79/view?usp=drive_link">
               <img src="images/yuluna-fanletter1.png" alt="" class="document-preview w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async">
-              <p class="text-center font-semibold" data-i18n="me.oshikatsu.fan1">Fanletter Book製作①</p>
+              <p class="heading-card text-center font-semibold" data-i18n="me.oshikatsu.fan1">Fanletter Book製作①</p>
             </a>
 
             <a href="https://drive.google.com/file/d/1FGKPSPUshlQix_xMYRJ1xpGAPwc1PFPT/view?usp=drive_link" class="i18n-href card-basic block p-4"
@@ -604,7 +605,7 @@
                data-href-en="https://drive.google.com/file/d/1FGKPSPUshlQix_xMYRJ1xpGAPwc1PFPT/view?usp=drive_link"
                data-href-zh="https://drive.google.com/file/d/1FGKPSPUshlQix_xMYRJ1xpGAPwc1PFPT/view?usp=drive_link">
               <img src="images/yuluna-fanletter2.png" alt="" class="document-preview w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async">
-              <p class="text-center font-semibold" data-i18n="me.oshikatsu.fan2">Fanletter Book製作②</p>
+              <p class="heading-card text-center font-semibold" data-i18n="me.oshikatsu.fan2">Fanletter Book製作②</p>
             </a>
 
             <a href="https://drive.google.com/file/d/1pBcU1ZO1jjiQHH7m8VZuFA8CamsKY-W0/view?usp=drive_link" class="i18n-href card-basic block p-4"
@@ -613,7 +614,7 @@
                data-href-en="https://drive.google.com/file/d/1pBcU1ZO1jjiQHH7m8VZuFA8CamsKY-W0/view?usp=drive_link"
                data-href-zh="https://drive.google.com/file/d/1pBcU1ZO1jjiQHH7m8VZuFA8CamsKY-W0/view?usp=drive_link">
               <img src="images/yuluna-fanletter3.jpg" alt="" class="document-preview w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async">
-              <p class="text-center font-semibold" data-i18n="me.oshikatsu.fan3">Fanletter Book製作③</p>
+              <p class="heading-card text-center font-semibold" data-i18n="me.oshikatsu.fan3">Fanletter Book製作③</p>
             </a>
 
             <a href="https://drive.google.com/file/d/1T54Tz3e4GKz_7HExEyzVw93TY2d1uxq5/view?usp=drive_link" class="i18n-href card-basic block p-4"
@@ -622,21 +623,21 @@
                data-href-en="https://drive.google.com/file/d/1uW4CU0I3idM_fQtToLLljX44TUtr6tBe/view?usp=drive_link"
                data-href-zh="https://drive.google.com/file/d/138ssJdeefwNnDjyd9eEN-UiDRv77A5Va/view?usp=drive_link">
               <img src="images/yuluna-event.png" alt="" class="document-preview w-full h-40 object-cover rounded-lg mb-3" loading="lazy" decoding="async">
-              <p class="text-center font-semibold" data-i18n="me.oshikatsu.event">応援イベント企画</p>
+              <p class="heading-card text-center font-semibold" data-i18n="me.oshikatsu.event">応援イベント企画</p>
             </a>
           </div>
         </div>
 
         <!-- グッズ製作 -->
         <div class="goods-section mb-12">
-          <h3 class="subsection-title" data-i18n="me.goods.title">グッズ製作</h3>
+          <h3 class="heading-subsection subsection-title" data-i18n="me.goods.title">グッズ製作</h3>
           <a href="https://drive.google.com/file/d/1PpYqKWlk4ljAUkix-eo1FsOS3fWpCzQU/view?usp=drive_link" class="i18n-href card-basic block p-4"
              target="_blank" rel="noopener noreferrer"
              data-href-ja="https://drive.google.com/file/d/1PpYqKWlk4ljAUkix-eo1FsOS3fWpCzQU/view?usp=drive_link"
              data-href-en="https://drive.google.com/file/d/1PpYqKWlk4ljAUkix-eo1FsOS3fWpCzQU/view?usp=drive_link"
              data-href-zh="https://drive.google.com/file/d/1PpYqKWlk4ljAUkix-eo1FsOS3fWpCzQU/view?usp=drive_link">
             <img src="images/Elysia-goods.png" alt="" class="document-preview w-full h-56 object-cover rounded-lg mb-3" loading="lazy" decoding="async">
-            <p class="text-center font-semibold" data-i18n="me.goods.card">グッズ制作</p>
+            <p class="heading-card text-center font-semibold" data-i18n="me.goods.card">グッズ制作</p>
           </a>
         </div>
       </section>
@@ -647,7 +648,7 @@
   <div id="tab-contact" class="tab-panel hidden pt-20">
     <div class="page-shell space-y-16 max-w-6xl mx-auto py-12">
       <section id="contact" class="px-6 md:px-0">
-        <h2 class="section-title" data-i18n="contact.title">お問い合わせ</h2>
+        <h2 class="heading-cover section-title" data-i18n="contact.title">お問い合わせ</h2>
         <div class="space-y-4 text-sm leading-relaxed text-gray-700 dark:text-gray-300 mt-4">
           <div class="mt-2 flex flex-col sm:flex-row sm:items-center sm:space-x-6 space-y-3 sm:space-y-0">
             <a href="mailto:kyou.shingi@gmail.com" class="inline-flex items-center text-indigo-600 dark:text-indigo-400 font-medium hover:underline">
@@ -674,7 +675,7 @@
   dark:from-indigo-800 dark:via-purple-800 dark:to-pink-800 
   text-gray-700 dark:text-gray-200 shadow-inner">
   <p class="font-medium tracking-wide">
-    Built with <span class="text-red-500">❤️</span> by <span class="text-indigo-600 dark:text-indigo-300 font-semibold">KYOU</span> | © <span id="currentYear">2026</span> All Rights Reserved
+    <span data-i18n="footer.signature">Built with</span> <span class="text-red-500">❤️</span> <span data-i18n="footer.by">by</span> <span class="text-indigo-600 dark:text-indigo-300 font-semibold">KYOU</span> | © <span id="currentYear">2026</span> <span data-i18n="footer.rights">All Rights Reserved</span>
   </p>
 </footer>
 
