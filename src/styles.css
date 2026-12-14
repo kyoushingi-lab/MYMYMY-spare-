@@ -9,7 +9,6 @@
   --ink:#111110;
   --muted:#111110;
   --type-body:18px;
-  --type-subhead:22px;
   --line:#c9c9c3;
   --line-strong:#777772;
   --hero:#f3f3ef;
@@ -999,10 +998,8 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 /* Shared readable hierarchy across the biography, project notes and travel. */
 .creator-site #tab-home .project-title {
   color:var(--ink);
-  font-size:var(--type-subhead);
 }
-.creator-site #tab-home .projects-card .p-2 > p:not(.project-title),
-.creator-site #tab-about .tools-grid p {
+.creator-site #tab-home .projects-card .p-2 > p:not(.project-title) {
   color:var(--ink);
   font-size:var(--type-body);
   line-height:1.6;
@@ -1015,12 +1012,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .creator-site #tab-about .cat-layout li,
 .creator-site #tab-about .cat-layout li span,
 .creator-site #tab-about .cat-layout p[data-i18n="me.cat.desc"],
-.creator-site #tab-works .work-groups summary,
-.creator-site #tab-works .work-grid a > p,
-.creator-site #tab-works .portfolio-card h4,
 .creator-site #tab-works .portfolio-card p,
-.creator-site #tab-works .fan-grid p,
-.creator-site #tab-works .goods-section p,
 .creator-site #tab-contact [data-i18n="contact.note"] {
   color:var(--ink);
   font-size:var(--type-body);
@@ -1032,11 +1024,14 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .creator-site #tab-about .edu-career-section .card-basic p {
   font-weight:700;
 }
+.creator-site #tab-about .tools-grid p,
 .creator-site #tab-about .cat-layout h4,
-.creator-site #tab-works .work-groups summary {
+.creator-site #tab-works .work-groups summary,
+.creator-site #tab-works .work-grid a > p,
+.creator-site #tab-works .portfolio-card h4,
+.creator-site #tab-works .fan-grid p,
+.creator-site #tab-works .goods-section p {
   color:var(--ink);
-  font-size:var(--type-subhead);
-  font-weight:700;
 }
 .creator-site #tab-about .edu-career-section .subsection-title,
 .creator-site #tab-about #tools > .section-title,
@@ -1061,7 +1056,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 @media (max-width:767px) {
   :root {
     --type-body:17px;
-    --type-subhead:20px;
   }
 }
 #contact > div > div > a { margin:0; }
