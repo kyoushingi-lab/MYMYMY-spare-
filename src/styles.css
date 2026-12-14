@@ -447,7 +447,6 @@ main,.site-footer { margin-left:280px; }
 .about-copy > p:first-child {
   margin-bottom:32px;
   font-size:clamp(20px,1.8vw,24px);
-  font-weight:600;
   line-height:1.65;
   letter-spacing:-.025em;
 }
@@ -1039,7 +1038,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 }
 .creator-site #tab-about .about-copy > p:first-child {
   font-size:var(--type-body);
-  font-weight:700;
 }
 .creator-site #tab-about .edu-career-section .card-basic span {
   font-weight:700;
