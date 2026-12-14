@@ -237,15 +237,151 @@ const i18n = {
       goods:{title:"周边制作",card:"周边设计"}
     },
     contact:{title:"联系我",note:"本网站仅出于个人兴趣而建立，请勿联系我。目前我在现公司工作得很愉快。"}
+  },
+
+  ko: {
+    "nav": {
+      "home": "홈",
+      "about": "자기소개",
+      "works": "주요 실적",
+      "contact": "연락처"
+    },
+    "hero": {
+      "roles": "게임 QA·운영·프로젝트 관리",
+      "tagline": "주간 업데이트 QA, 테스트 케이스 표준화, QA 지원 도구 개발"
+    },
+    "home": {
+      "projectsTitle": "참여 프로젝트",
+      "projects": {
+        "ctw": {
+          "company": "2022.08–2023.08 CTW 주식회사",
+          "role": "게임 PM·운영·QA"
+        },
+        "yostar": {
+          "company": "2023.09–현재 주식회사 Yostar",
+          "role": "게임 QA",
+          "title": "벽람항로"
+        }
+      }
+    },
+    "about": {
+      "title": "자기소개",
+      "p1": "2023년 9월부터 Yostar의 《벽람항로》 팀에서 주간 업데이트 QA를 담당하고 있습니다. 업데이트 내용을 직접 확인하고 인수 테스트와 회귀 테스트를 수행하며, 결함 수정 상황을 추적하고 테스트 케이스 표준화를 추진합니다. OpenAI Codex로 QA 지원 도구와 인수 테스트 스크립트를 개발·유지보수하고, 도구와 작업 흐름 7건을 정리했습니다.",
+      "p2": "이전에는 CTW에서 일본 시장을 대상으로 여러 게임의 프로젝트 관리와 운영을 담당했습니다. 중국 개발팀 및 사내 디자인·마케팅 팀과 협업하고, 이벤트와 게임 내 패키지를 기획했으며, KPI 분석을 통해 운영 성과를 평가했습니다.",
+      "p3": "《FLOWERS》 시리즈 4편의 중국어 간체 현지화를 팀 리더로서 이끌었습니다. 퍼블리셔와의 소통과 팀 내 조율을 맡고, 번역·교정·테스트에 참여해 중국어판의 Steam 정식 출시를 지원했습니다.",
+      "edu": "학력",
+      "eduItem1": "교토예술대학교 대학원 예술연구과 디자인 분야 예술학 석사",
+      "certTitle": "어학 자격",
+      "eduCert": "일본어능력시험(JLPT) N1",
+      "job1": "야히로전기 주식회사",
+      "job1Desc": "조명 프로젝트 진행 관리, 중국 공장과의 업무 조율, 홍보물 제작",
+      "job2": "CTW 주식회사",
+      "job2Desc": "게임 운영·프로젝트 관리, 이벤트·패키지 기획, KPI 분석, 개발팀 및 사내 부서와의 협업",
+      "job3": "주식회사 Yostar",
+      "job3Desc": "게임 QA 담당(주간 업데이트 인수 테스트)",
+      "job3Period": "2023.09–현재",
+      "career": "경력"
+    },
+    "works": {
+      "title": "주요 실적",
+      "role": {
+        "gd": "그래픽 디자인",
+        "ep": "이벤트 기획",
+        "pm": "게임 프로젝트 관리",
+        "op": "게임 운영",
+        "qa": "게임 QA"
+      },
+      "yahiro": {
+        "title": "2021.04–2022.06 야히로전기 주식회사",
+        "catalog": "회사 제품 카탈로그",
+        "pamphlet": "회사 브로슈어",
+        "case": "제작 사례"
+      },
+      "ctw": {
+        "title": "2022.08–2023.08 CTW 주식회사",
+        "kantai": "함대소녀(서비스 종료)",
+        "yamato": "우주전함 야마토: 미래로의 항로",
+        "ginei": "은하영웅전설: 전투의 윤무곡",
+        "wixoss": "WIXOSS 멀티버스",
+        "seirei": "정령환상기 어나더 테일",
+        "kpi": "게임 내 선물 패키지 기획 사례",
+        "event": "게임 이벤트 기획·실행 사례"
+      },
+      "yostar": {
+        "title": "2023.09–현재 주식회사 Yostar",
+        "qaCases": "벽람항로 QA 테스트 케이스(중국어)",
+        "calc": "벽람항로 피해량 계산기(중국어)",
+        "codexAcceptance": "Codex로 만든 인수 테스트 도구"
+      }
+    },
+    "portfolio": {
+      "title": "작품 모음",
+      "plan": "FLOWERS 현지화 기획서",
+      "planDesc": "프로젝트 배경과 번역 방향을 정리했습니다.",
+      "flowersTitle": "PC 게임 《FLOWERS: 사계》 일본어·중국어 현지화 프로젝트",
+      "flowers": {
+        "weiboTitle": "「성 앙그레쿰 학원」 (Weibo)",
+        "weiboDesc": "공식 팀과 협력해 중국어권 독자를 위한 계정을 운영하고 소식을 전합니다.",
+        "spring": "FLOWERS 시리즈 첫 번째 작품 ‘봄 편’.<br>일정 관리, 번역, 교정, 이미지 편집을 총괄했습니다.",
+        "summer": "FLOWERS 시리즈 두 번째 작품 ‘여름 편’.<br>일정 관리, 번역, 교정, 이미지 편집을 총괄했습니다.",
+        "autumn": "FLOWERS 시리즈 세 번째 작품 ‘가을 편’.<br>일정 관리, 번역, 교정, 이미지 편집을 총괄했습니다.",
+        "winter": "FLOWERS 시리즈 마지막 작품 ‘겨울 편’.<br>일정 관리, 번역, 교정, 이미지 편집을 총괄했습니다."
+      }
+    },
+    "tools": {
+      "title": "사용 도구"
+    },
+    "me": {
+      "title": "나의 이야기",
+      "cat": {
+        "section": "반려묘",
+        "name": "네리네 (Nerine)",
+        "birthLabel": "생일:",
+        "birth": "2022년 9월 16일",
+        "typeLabel": "품종:",
+        "type": "골든 브리티시 쇼트헤어",
+        "charLabel": "성격:",
+        "char": "애교가 많고 조금 새침하며 호기심이 많아요.",
+        "likeLabel": "좋아하는 것:",
+        "like": "새우, 고양이 낚싯대, 레이저 포인터",
+        "desc": "네리네는 매일 함께 지내는 소중한 가족입니다. 일과 일상에 위로와 활력을 줍니다."
+      },
+      "travel": {
+        "title": "여행"
+      },
+      "oshikatsu": {
+        "title": "팬 활동",
+        "weiboTitle": "「나카무라 유리카 중국어 일기」 (Weibo)",
+        "weiboDesc": "비공식 팬 계정입니다. 주요 운영진으로 참여해 번역 콘텐츠와 응원 활동 소식을 전합니다.",
+        "fan1": "팬레터북 제작 ①",
+        "fan2": "팬레터북 제작 ②",
+        "fan3": "팬레터북 제작 ③",
+        "event": "오프라인 응원 행사 기획"
+      },
+      "goods": {
+        "title": "굿즈 제작",
+        "card": "굿즈 디자인"
+      }
+    },
+    "contact": {
+      "title": "연락처",
+      "note": "개인적인 관심으로 만든 웹사이트입니다. 연락은 삼가 주세요. 현재 회사에서 즐겁게 일하고 있습니다."
+    },
+    "footer": {
+      "signature": "제작",
+      "by": "·",
+      "rights": "모든 권리 보유"
+    }
   }
 };
 
-const supportedLanguages = new Set(['ja', 'en', 'zh']);
+const supportedLanguages = new Set(['ja', 'en', 'zh', 'ko']);
 const tabIds = new Set(['home', 'about', 'works', 'contact']);
 const uiText = {
   ja: { dark: 'ダークモードを切り替え', light: 'ライトモードに切り替え', menuOpen: 'メニューを開く', menuClose: 'メニューを閉じる', top: 'ページの先頭へ', map: '旅行マップ' },
   en: { dark: 'Switch to dark mode', light: 'Switch to light mode', menuOpen: 'Open menu', menuClose: 'Close menu', top: 'Back to top', map: 'Travel map' },
-  zh: { dark: '切换到深色模式', light: '切换到浅色模式', menuOpen: '打开菜单', menuClose: '关闭菜单', top: '返回顶部', map: '旅行地图' }
+  zh: { dark: '切换到深色模式', light: '切换到浅色模式', menuOpen: '打开菜单', menuClose: '关闭菜单', top: '返回顶部', map: '旅行地图' },
+  ko: { dark: '다크 모드로 전환', light: '라이트 모드로 전환', menuOpen: '메뉴 열기', menuClose: '메뉴 닫기', top: '맨 위로', map: '여행 지도' }
 };
 
 function readPreference(key, fallback) {
@@ -266,8 +402,8 @@ function currentLanguage() {
 }
 
 function localizedUrl(element, stem, lang) {
-  const suffix = lang === 'ja' ? 'Ja' : lang === 'en' ? 'En' : 'Zh';
-  return element.dataset[stem + suffix] || element.dataset[stem] || element.getAttribute('href') || '#';
+  const suffix = lang.charAt(0).toUpperCase() + lang.slice(1);
+  return element.dataset[stem + suffix] || (lang === 'ko' && element.dataset[stem + 'En']) || element.dataset[stem] || element.getAttribute('href') || '#';
 }
 
 function updateUiLabels(lang) {
@@ -280,12 +416,19 @@ function updateUiLabels(lang) {
   document.querySelector('iframe').setAttribute('title', labels.map);
 }
 
+const footerEnglish = { signature: 'Built with', by: 'by', rights: 'All Rights Reserved' };
+
+document.querySelectorAll('img[src$="MYMYMY.jpg"], img[src*="images/travel"]').forEach(image => {
+  image.dataset.defaultAlt = image.getAttribute('alt') || '';
+});
+
 function setLanguage(lang) {
   if (!supportedLanguages.has(lang)) lang = 'ja';
   const dict = i18n[lang];
   document.querySelectorAll('[data-i18n]').forEach(element => {
     const value = translation(dict, element.dataset.i18n);
     if (typeof value === 'string') element.textContent = value.replace(/<br\s*\/?\s*>/gi, '\n');
+    else if (element.dataset.i18n.startsWith('footer.')) element.textContent = footerEnglish[element.dataset.i18n.split('.')[1]];
   });
   document.querySelectorAll('.i18n-href').forEach(link => {
     link.href = localizedUrl(link, 'href', lang);
@@ -297,6 +440,19 @@ function setLanguage(lang) {
   });
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   savePreference('lang', lang);
+  const url = new URL(window.location.href);
+  if (url.searchParams.has('lang') && url.searchParams.get('lang') !== lang) {
+    url.searchParams.set('lang', lang);
+    history.replaceState(null, '', url);
+  }
+  const korean = lang === 'ko';
+  document.querySelectorAll('img[src$="MYMYMY.jpg"]').forEach(image => {
+    image.alt = korean ? 'KYOU 프로필 사진' : image.dataset.defaultAlt;
+  });
+  document.querySelectorAll('img[src*="images/travel"]').forEach(image => {
+    const number = /travel(\d+)\.jpg/.exec(image.getAttribute('src'))?.[1];
+    image.alt = korean ? `여행 사진 ${number}` : image.dataset.defaultAlt;
+  });
   updateUiLabels(lang);
 }
 
@@ -499,7 +655,8 @@ document.addEventListener('click', event => {
   const messages = {
     ja: { prompt: 'パスワードを入力してください:', error: 'パスワードが間違っています！' },
     en: { prompt: 'Please enter the password:', error: 'Incorrect password!' },
-    zh: { prompt: '请输入密码：', error: '密码错误！' }
+    zh: { prompt: '请输入密码：', error: '密码错误！' },
+    ko: { prompt: '비밀번호를 입력해 주세요.', error: '비밀번호가 올바르지 않습니다.' }
   };
   const lang = currentLanguage();
   const password = window.prompt(messages[lang].prompt);
@@ -511,7 +668,8 @@ document.addEventListener('click', event => {
 });
 
 document.getElementById('currentYear').textContent = new Date().getFullYear();
-setLanguage(currentLanguage());
+const linkedLanguage = new URLSearchParams(window.location.search).get('lang');
+setLanguage(supportedLanguages.has(linkedLanguage) ? linkedLanguage : currentLanguage());
 showTab(currentTabFromHash());
 marqueeController = initMarquee();
 initOptionalLibraries();
