@@ -48,7 +48,7 @@ const i18n = {
       planDesc:"プロジェクト背景と翻訳の方向性。",
       flowersTitle: "PCゲーム『FLOWERS・四季』日中翻訳プロジェクト",
       flowers:{
-        weiboTitle:"FLOWERS ファンアカウント（Weibo）",
+        weiboTitle:"「聖アングレカム学院」（Weibo）",
         weiboDesc:"公式と連携し、中国語圏向けのアカウント運営と情報発信を担当しています。",
         spring:"FLOWERS シリーズ第1作「春篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。",
         summer:"FLOWERS シリーズ第2作「夏篇」。<br>進行管理、翻訳、校正および画像処理の統括を担当。",
@@ -70,7 +70,7 @@ const i18n = {
       travel:{title:"旅行"},
       oshikatsu:{
         title:"推し活",
-        weiboTitle:"中村ゆりか ファンアカウント（Weibo）",
+        weiboTitle:"「中村ゆりか中国語日記」（Weibo）",
         weiboDesc:"非公式のファンアカウントです。主要メンバーとして運営に参加し、翻訳や応援活動の情報を発信しています。",
         fan1:"Fanletter Book製作①",fan2:"Fanletter Book製作②",fan3:"Fanletter Book製作③",event:"応援イベント企画"
       },
@@ -128,7 +128,7 @@ const i18n = {
       planDesc:"Project Background and Translation Direction.",
       flowersTitle: "PC Game “FLOWERS: Four Seasons” JP–CN Localization Project",
       flowers:{
-        weiboTitle:"FLOWERS Fan Account (Weibo)",
+        weiboTitle:"“Saint Angraecum Academy” (Weibo)",
         weiboDesc:"I help run this Chinese-language fan account and work with the official team to share updates.",
         spring:"Series Vol.1 “Spring”. <br>Coordinated schedule, translation, proofreading, and image editing.",
         summer:"Series Vol.2 “Summer”. <br>Coordinated schedule, translation, proofreading, and image editing.",
@@ -150,7 +150,7 @@ const i18n = {
       travel:{title:"Travel"},
       oshikatsu:{
         title:"Oshi Activities",
-        weiboTitle:"Yurika Nakamura Fan Account (Weibo)",
+        weiboTitle:"“Yurika Nakamura’s Chinese Diary” (Weibo)",
         weiboDesc:"I’m a core member of the team behind this unofficial account. I share translations and fan activity updates.",
         fan1:"Fanletter Book I",fan2:"Fanletter Book II",fan3:"Fanletter Book III",event:"Cheering Event Plan"
       },
@@ -208,7 +208,7 @@ const i18n = {
       planDesc:"项目背景与翻译方针。",
       flowersTitle: "PC 游戏《FLOWERS・四季》日译中本地化项目",
       flowers:{
-        weiboTitle:"FLOWERS 粉丝账号（微博）",
+        weiboTitle:"「圣彗星兰学院」（Weibo）",
         weiboDesc:"与官方团队合作，负责账号运营，并面向中文读者发布资讯。",
         spring:"系列第一作《春篇》。<br>负责统筹进度管理、翻译、校对及图片处理。",
         summer:"系列第二作《夏篇》。<br>负责统筹进度管理、翻译、校对及图片处理。",
@@ -230,7 +230,7 @@ const i18n = {
       travel:{title:"旅行"},
       oshikatsu:{
         title:"应援活动",
-        weiboTitle:"中村百合香 粉丝账号（微博）",
+        weiboTitle:"「中村百合香中文日记」（Weibo）",
         weiboDesc:"「中村百合香中文日记」是非官方粉丝账号。我作为主要成员参与运营，发布翻译和应援活动资讯。",
         fan1:"活动应援册制作①",fan2:"活动应援册制作②",fan3:"活动应援册制作③",event:"线下应援活动企划"
       },
