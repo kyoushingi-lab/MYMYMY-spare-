@@ -726,8 +726,8 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   object-fit:contain;
   background:var(--surface);
 }
-#portfolio a[href*="steampowered"] { padding:0 0 22px; border-bottom:1px solid var(--line); }
-#portfolio a[href*="steampowered"] h4 { margin-bottom:8px; }
+#portfolio a[href*="steampowered"]:not(.showcase-card) { padding:0 0 22px; border-bottom:1px solid var(--line); }
+#portfolio a[href*="steampowered"]:not(.showcase-card) h4 { margin-bottom:8px; }
 #oshigoods { padding-top:48px; }
 #oshigoods .subsection-title { margin-bottom:26px; font-size:clamp(29px,3.3vw,44px); }
 .fan-grid {
@@ -1118,7 +1118,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   aspect-ratio: 460 / 215;
   object-fit: contain;
 }
-.showcase-caption { min-block-size: 6.5rem; overflow-wrap: anywhere; }
+.showcase-caption { min-block-size: 10rem; overflow-wrap: anywhere; }
 .showcase-card > p.showcase-caption { display: grid; place-content: center; }
 .showcase-caption > p { margin-top: .25rem; }
 @media (min-width: 640px) {
@@ -1134,4 +1134,8 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   border: 1px solid var(--line);
   border-radius: 0;
   background: var(--surface);
+}
+.creator-site #tab-works #portfolio .showcase-caption > p {
+  font-size: .875rem;
+  line-height: 1.5;
 }
