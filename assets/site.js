@@ -230,7 +230,7 @@ const i18n = {
     tools:{title:"使用工具"},
     me:{
       title:"了解我",
-      kpop: "追星",
+      kpop: "K-pop",
       cat:{
         section: "猫咪",
         name: "奈莉奈（Nerine）",
