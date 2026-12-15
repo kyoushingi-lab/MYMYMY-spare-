@@ -59,6 +59,7 @@ const i18n = {
     tools:{title:"使用ツール"},
     me:{
       title:"私について",
+      kpop: "推し活",
       cat:{
         section: "猫",
         name: "ネリネ (Nerine)",
@@ -139,6 +140,7 @@ const i18n = {
     tools:{title:"Tools"},
     me:{
       title:"Get to Know Me",
+      kpop: "Favorite K-pop Groups",
       cat:{
         section: "Cat",
         name: "Nerine",
@@ -219,6 +221,7 @@ const i18n = {
     tools:{title:"使用工具"},
     me:{
       title:"了解我",
+      kpop: "追星",
       cat:{
         section: "猫咪",
         name: "奈莉奈（Nerine）",
@@ -333,6 +336,7 @@ const i18n = {
     },
     "me": {
       "title": "나의 이야기",
+      "kpop": "좋아하는 K-pop 그룹",
       "cat": {
         "section": "반려묘",
         "name": "네리네 (Nerine)",
