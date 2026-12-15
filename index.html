@@ -208,7 +208,7 @@
         <div class="space-y-3 mt-2">
           <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
             <span class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold whitespace-nowrap shrink-0">2019.04–2021.03</span>
-            <p class="font-medium leading-relaxed" data-i18n="about.eduItem1">京都芸術大学 大学院 芸術研究科 デザイン領域 修了</p>
+            <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.eduItem1">京都芸術大学 大学院 芸術研究科 デザイン領域 修了</h4>
           </div>
         </div>
 
@@ -238,23 +238,35 @@
           </div>
         </div>
 
-        <h3 class="heading-subsection subsection-title mt-6" data-i18n="about.certTitle">語学資格</h3>
+        <h3 class="heading-subsection subsection-title mt-6" data-i18n="about.certTitle">語学・資格</h3>
         <div class="space-y-3 mt-2">
-          <div class="card-basic flex items-start p-4 bg-white dark:bg-gray-800 rounded-lg">
-            <p class="font-medium leading-relaxed col-span-full" data-i18n="about.eduCert">日本語能力試験（JLPT）N1</p>
+          <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
+            <div class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36" data-i18n="about.languageLabel">語学</div>
+            <div class="min-w-0">
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.eduCert">日本語能力試験（JLPT）N1</h4>
+            </div>
           </div>
-          <div id="duolingo-scores" class="card-basic p-4 bg-white dark:bg-gray-800 rounded-lg">
-            <h4 class="heading-card font-semibold" data-i18n="about.duolingoTitle">Duolingo 学習スコア</h4>
-            <dl class="flex flex-wrap gap-x-6 gap-y-2 mt-2 text-sm">
-              <div class="flex items-baseline gap-2">
-                <dt data-i18n="about.duolingoKorean">韓国語</dt>
-                <dd class="font-semibold tabular-nums">12.2</dd>
-              </div>
-              <div class="flex items-baseline gap-2">
-                <dt data-i18n="about.duolingoCantonese">広東語</dt>
-                <dd class="font-semibold tabular-nums">15.0</dd>
-              </div>
-            </dl>
+          <div id="duolingo-scores" class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
+            <div class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36" data-i18n="about.languageLabel">語学</div>
+            <div class="min-w-0">
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.duolingoTitle">Duolingo 学習スコア</h4>
+              <dl class="qualification-score-details flex flex-wrap gap-x-6 gap-y-2 mt-1 text-sm font-normal leading-relaxed text-gray-600 dark:text-gray-300">
+                <div class="flex items-baseline gap-2">
+                  <dt data-i18n="about.duolingoKorean">韓国語</dt>
+                  <dd class="font-bold tabular-nums">12.2</dd>
+                </div>
+                <div class="flex items-baseline gap-2">
+                  <dt data-i18n="about.duolingoCantonese">広東語</dt>
+                  <dd class="font-bold tabular-nums">15.0</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <div class="card-basic flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4 p-4 bg-white dark:bg-gray-800 rounded-lg">
+            <div class="text-sm text-indigo-600 dark:text-indigo-300 font-semibold shrink-0 whitespace-nowrap sm:w-36" data-i18n="about.qualificationLabel">資格</div>
+            <div class="min-w-0">
+              <h4 class="heading-company text-base font-bold leading-snug text-gray-900 dark:text-gray-100" data-i18n="about.drivingLicence">普通自動車運転免許（AT限定）</h4>
+            </div>
           </div>
         </div>
       </section>
