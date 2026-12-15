@@ -479,6 +479,8 @@ main,.site-footer { margin-left:280px; }
 .edu-career-section .card-basic p { margin:0; font-size:16px; }
 .creator-site .edu-career-section .card-basic :is([data-i18n$="Desc"], .qualification-score-details) { color:#4b5563; }
 html.dark .creator-site .edu-career-section .card-basic :is([data-i18n$="Desc"], .qualification-score-details) { color:var(--muted); }
+.creator-site .edu-career-section :is([data-i18n="about.languageLabel"], [data-i18n="about.qualificationLabel"]) { color:#4f46e5; }
+html.dark .creator-site .edu-career-section :is([data-i18n="about.languageLabel"], [data-i18n="about.qualificationLabel"]) { color:#a5b4fc; }
 .tools-grid {
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
