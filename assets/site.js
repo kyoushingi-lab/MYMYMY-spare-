@@ -526,10 +526,13 @@ function initVisibleSwipers() {
     if (container.swiper) return;
     new window.Swiper(container, {
       loop: true,
-      pagination: { el: container.querySelector('.swiper-pagination') },
-      navigation: {
-        nextEl: container.querySelector('.swiper-button-next'),
-        prevEl: container.querySelector('.swiper-button-prev')
+      grabCursor: true,
+      simulateTouch: true,
+      pagination: { el: container.querySelector('.swiper-pagination'), clickable: true },
+      autoplay: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? false : {
+        delay: 4500,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true
       }
     });
   });
@@ -547,7 +550,6 @@ function initMarquee() {
   for (let i = 1; i < originals.length; i++) clones.push(originals[i].cloneNode(true));
   clones.forEach(card => {
     card.setAttribute('aria-hidden', 'true');
-    card.setAttribute('inert', '');
     card.querySelectorAll('a, button, [tabindex]').forEach(control => control.tabIndex = -1);
     track.appendChild(card);
   });
@@ -560,15 +562,21 @@ function initMarquee() {
   let hovering = false;
   let focusing = false;
   let inViewport = true;
+  let gesture = null;
+  let dragged = false;
 
-  function measure() {
-    width = firstClone.offsetLeft - originals[0].offsetLeft;
-    if (width > 0) position = -((-position) % width);
+  function renderPosition() {
+    if (width > 0) position = ((position % width) - width) % width;
     track.style.transform = 'translate3d(' + position + 'px,0,0)';
   }
 
+  function measure() {
+    width = firstClone.offsetLeft - originals[0].offsetLeft;
+    if (!focusing) renderPosition();
+  }
+
   function canRun() {
-    return width > 0 && !motion.matches && !hovering && !focusing && inViewport &&
+    return width > 0 && !motion.matches && !hovering && !focusing && !gesture && inViewport &&
       !document.hidden && !document.getElementById('tab-home').classList.contains('hidden');
   }
 
@@ -578,8 +586,7 @@ function initMarquee() {
     const elapsed = lastTime ? Math.min(now - lastTime, 100) : 0;
     lastTime = now;
     position -= 40 * elapsed / 1000;
-    if (-position >= width) position += width;
-    track.style.transform = 'translate3d(' + position + 'px,0,0)';
+    renderPosition();
     frame = requestAnimationFrame(step);
   }
 
@@ -592,17 +599,67 @@ function initMarquee() {
     }
   }
 
-  marquee.addEventListener('mouseenter', () => { hovering = true; update(); });
-  marquee.addEventListener('mouseleave', () => { hovering = false; update(); });
-  marquee.addEventListener('focusin', () => {
+  marquee.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') { hovering = true; update(); }
+  });
+  marquee.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse') { hovering = false; update(); }
+  });
+  marquee.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    dragged = false;
+    if (!width || (motion.matches && event.pointerType !== 'mouse')) return;
+    gesture = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    update();
+  });
+  window.addEventListener('pointermove', event => {
+    if (event.pointerId !== gesture?.id) return;
+    const distance = event.clientX - gesture.x;
+    if (!dragged) {
+      const vertical = Math.abs(event.clientY - gesture.y);
+      if (Math.max(Math.abs(distance), vertical) < 6) return;
+      if (vertical >= Math.abs(distance)) { finishGesture(event); return; }
+      dragged = true;
+      marquee.setPointerCapture(event.pointerId);
+      marquee.setAttribute('data-dragging', '');
+    }
+    gesture.x = event.clientX;
+    if (motion.matches || focusing) {
+      marquee.scrollLeft -= distance;
+    } else {
+      position += distance;
+      renderPosition();
+    }
+  });
+  function finishGesture(event) {
+    if (event.pointerId !== gesture?.id) return;
+    gesture = null;
+    marquee.removeAttribute('data-dragging');
+    update();
+  }
+  window.addEventListener('pointerup', finishGesture);
+  window.addEventListener('pointercancel', finishGesture);
+  marquee.addEventListener('lostpointercapture', event => {
+    if (event.target === marquee) finishGesture(event);
+  });
+  marquee.addEventListener('dragstart', event => event.preventDefault());
+  marquee.addEventListener('click', event => {
+    if (!dragged || event.detail === 0) return;
+    dragged = false;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+  }, true);
+  marquee.addEventListener('focusin', event => {
+    if (!event.target.matches(':focus-visible')) return;
     focusing = true;
     position = 0;
     track.style.transform = 'none';
     update();
   });
   marquee.addEventListener('focusout', event => {
-    if (event.relatedTarget && marquee.contains(event.relatedTarget)) return;
+    if (!focusing || (event.relatedTarget && marquee.contains(event.relatedTarget))) return;
     focusing = false;
+    if (!motion.matches) marquee.scrollLeft = 0;
     update();
   });
   document.addEventListener('visibilitychange', update);
