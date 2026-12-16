@@ -1059,7 +1059,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 @media (max-width: 380px) {
   .nav-controls { gap:4px; }
   .lang-switch { margin-inline-end:0; }
-  .creator-site .lang-btn { width: 36px; min-width: 36px; }
+  .creator-site .lang-btn { width:clamp(32px,calc(10vw - 2px),36px); min-width:0; }
 }
 
 /* Keep the cat panels and selected project previews aligned. */
