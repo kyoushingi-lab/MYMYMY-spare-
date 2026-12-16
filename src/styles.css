@@ -396,26 +396,29 @@ main,.site-footer { margin-left:280px; }
 #about .about-layout {
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);
-  align-items:start;
-  gap:clamp(24px,3.5vw,48px);
-  margin-top:0;
+  align-items:stretch;
+  column-gap:clamp(24px,3.5vw,48px);
+  row-gap:12px;
 }
-#about .about-layout > * { grid-column:auto; min-width:0; }
+#about .about-layout > * { min-width:0; }
+#about .about-layout > .resume-disclosure { grid-column:2; }
 .about-profile {
-  width:100%;
+  display:flex;
+  flex-direction:column;
   text-align:left;
 }
-.about-profile img {
+.about-portrait {
+  position:relative;
+  flex:1;
+}
+.about-portrait img {
   display:block;
+  position:absolute;
+  inset:0;
   width:100%;
-  height:auto;
-  aspect-ratio:4 / 5;
-  margin:0 0 20px;
-  border:0;
-  border-radius:0;
+  height:100%;
   object-fit:cover;
-  transform:none;
-  cursor:default;
+  object-position:center 42%;
 }
 .about-profile > p { margin:0 0 6px; text-align:left; }
 .about-profile > p:first-of-type {
@@ -427,9 +430,11 @@ main,.site-footer { margin-left:280px; }
   letter-spacing:-.07em;
 }
 .about-profile > p:last-of-type {
+  margin-bottom:14px;
   color:var(--muted);
   font-size:13px;
   line-height:1.65;
+  text-wrap:balance;
 }
 .about-copy {
   margin:0;
@@ -898,9 +903,14 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   .subsection-title { font-size:25px; }
   #about .about-layout {
     grid-template-columns:minmax(0,1fr);
-    gap:24px;
+    row-gap:20px;
   }
-  .about-profile img { width:min(72%,260px); margin-bottom:15px; }
+  #about .about-layout > .resume-disclosure { grid-column:1; }
+  .about-portrait {
+    flex:none;
+    width:min(100%,300px);
+    aspect-ratio:4 / 5;
+  }
   .edu-career-section .subsection-title,#tools > .section-title,#me-basic > .section-title { font-size:28px; }
   .edu-career-section .card-basic {
     grid-template-columns:1fr;
