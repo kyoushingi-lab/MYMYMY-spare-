@@ -1139,7 +1139,6 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   --result-card-width:100%;
   --result-frame:color-mix(in srgb, var(--page), var(--line) 22%);
 }
-#tab-works .page-shell { max-width:2216px; }
 #kpop > .grid {
   grid-template-columns:repeat(var(--result-columns, 1), minmax(0, var(--result-card-width)));
 }
@@ -1190,4 +1189,11 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 @media (max-width:639px) {
   #tab-works .work-grid > a { flex-basis:calc((100% - var(--result-gap)) / 2); }
+}
+/* Use the same centered page shell as the About tab. */
+@media (min-width:900px) {
+  #tab-works { --result-card-width:calc((100vw - 144px) / 3); }
+}
+@media (min-width:1024px) {
+  #tab-works { --result-card-width:min(357.33px, calc((100vw - 424px) / 3)); }
 }
