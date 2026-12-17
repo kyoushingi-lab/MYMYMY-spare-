@@ -1234,11 +1234,22 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   }
 }
 
+html:lang(ja) #tab-home .hero-copy [data-i18n="hero.roles"] {
+  font-size:clamp(13px, 1.15vw, 16px);
+}
+@media (max-width:767px) {
+  html:lang(ja) #tab-home .hero-copy [data-i18n="hero.tagline"] {
+    font-size:clamp(20px, 6vw, 26px);
+  }
+}
 @media (min-width:768px) {
-  html:lang(ja) #tab-home .hero-details { container-type:inline-size; }
+  html:lang(ja) #tab-home .hero-details {
+    width:100%;
+    container-type:inline-size;
+  }
   html:lang(ja) #tab-home .hero-copy [data-i18n="hero.tagline"] {
     max-width:none;
-    font-size:min(25px, 2.55cqw);
+    font-size:min(28px, 2.75cqw);
     white-space:nowrap;
   }
 }
