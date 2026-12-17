@@ -523,12 +523,17 @@ html.dark .creator-site .edu-career-section .card-basic :is([data-i18n$="Desc"],
 .cat-layout li { padding:6px 0; }
 .cat-layout li :first-child { color:var(--muted); }
 .cat-layout p[data-i18n="me.cat.desc"] { margin-top:26px; color:var(--ink); font-size:15px; line-height:1.85; }
-.travel-section { margin-top:48px; }
-#me-basic .travel-section .swiper { height:18rem; }
+.travel-section {
+  --travel-media-height:440px;
+  margin-top:48px;
+}
+#me-basic .travel-section :is(.swiper, iframe) {
+  width:100%;
+  height:var(--travel-media-height);
+}
 #me-basic iframe {
   display:block;
   width:100%;
-  height:440px;
   margin-top:22px;
   border:0;
   border-radius:0;
@@ -879,8 +884,10 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   .tools-grid { grid-template-columns:repeat(auto-fit,minmax(96px,1fr)); gap:12px; }
   .tools-grid .card-basic { min-height:88px; padding:10px 0; }
   .tools-grid p { font-size:11px; overflow-wrap:anywhere; }
-  .travel-section { margin-top:36px; }
-  #me-basic iframe { height:320px; }
+  .travel-section {
+    --travel-media-height:320px;
+    margin-top:36px;
+  }
   .work-groups > div > .subsection-title { font-size:28px; }
   .creator-site .steam-cover { height:auto; }
   .portfolio-card.flex { align-items:flex-start; gap:14px; }
