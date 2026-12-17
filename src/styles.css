@@ -385,6 +385,7 @@ main,.site-footer { margin-left:280px; }
 
 /* Biography: long-form text and an editorial portrait. */
 #about .about-layout {
+  --profile-name-size:clamp(38px, 3.75vw, 54px);
   display:grid;
   grid-template-columns:minmax(0,1fr) minmax(0,1.85fr);
   align-items:stretch;
@@ -415,7 +416,7 @@ main,.site-footer { margin-left:280px; }
 .about-profile > p:first-of-type {
   color:var(--ink);
   font-family:'Inter',sans-serif;
-  font-size:clamp(38px, 3.75vw, 54px);
+  font-size:var(--profile-name-size);
   font-weight:800;
   line-height:1;
   letter-spacing:-.07em;
@@ -428,8 +429,8 @@ main,.site-footer { margin-left:280px; }
   text-wrap:balance;
 }
 .about-copy {
-  align-self:center;
-  margin:0;
+  align-self:start;
+  margin:calc(var(--profile-name-size) + 4px) 0 0;
   color:var(--ink);
   font-size:17px;
   line-height:1.9;
@@ -863,6 +864,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
     row-gap:20px;
   }
   #about .about-layout > .resume-disclosure { grid-column:1; }
+  .about-copy { margin-top:0; }
   .about-portrait {
     flex:none;
     width:min(100%,300px);
