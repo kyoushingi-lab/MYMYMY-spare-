@@ -574,11 +574,11 @@ a.card-basic {
 }
 a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .work-groups > div {
-  padding:40px 0 0;
-  border-top:2px solid var(--ink);
+  padding:32px 0 0;
+  border-top:1px solid var(--line);
 }
 .work-groups > div:first-child { padding-top:0; border-top:0; }
-.work-groups > div + div { margin-top:clamp(38px,5vw,64px); }
+.work-groups > div + div { margin-top:clamp(28px,4vw,48px); }
 .work-groups > div > .subsection-title {
   max-width:950px;
   margin:0 0 20px;
@@ -591,7 +591,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   position:relative;
   min-height:52px;
   padding:12px 42px 12px 0;
-  border-top:1px solid var(--line);
   color:var(--muted);
   font-size:14px;
   font-weight:700;
@@ -601,29 +600,16 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .work-groups summary::-webkit-details-marker { display:none; }
 .work-groups summary::after { content:'+'; position:absolute; right:10px; top:8px; color:var(--ink); font-family:'Inter',sans-serif; font-size:23px; font-weight:400; }
 .work-groups details[open] summary::after { content:'−'; }
-#works :is(.work-grid, .showcase-grid) {
-  display: grid;
-  gap: clamp(16px, 2vw, 24px);
-  margin-top: 16px;
-  grid-template-columns: repeat(var(--work-columns, 1), minmax(0, 1fr));
-}
-#works .work-grid { --work-columns: 2; }
-#works :is(.work-grid, .showcase-grid) > a {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  min-width: 0;
-  padding: 0;
+#works .work-grid {
+  max-width: 56rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 #works .game-poster {
   width: 100%;
   height: auto;
   object-fit: contain;
-  border: 1px solid var(--line);
   border-radius: 0;
-  background: var(--surface);
 }
-#works .showcase-grid .showcase-preview { aspect-ratio: 16 / 9; }
 .creator-site #tab-works #works .heading-card {
   margin: 0;
   padding: 0;
@@ -636,13 +622,8 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-@media (min-width: 640px) {
-  #works .showcase-grid { --work-columns: 2; }
-  #works .work-grid { --work-columns: 3; }
-}
-@media (min-width: 1024px) {
-  #works .showcase-grid { --work-columns: 3; }
-  #works .work-grid { --work-columns: 5; }
+@media (min-width: 768px) {
+  #works .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .creator-site .document-preview {
   display:block;
@@ -1070,45 +1051,50 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 :is(#me, #me-basic) .cat-gallery :is(.swiper-slide, img) { height: 100%; }
 .cat-gallery img { display: block; width: 100%; }
-/* Give project, game and fan-work previews a shared grid and caption scale. */
+/* Use the same landscape frames for company work and the four FLOWERS releases. */
+#works .work-grid,
 .showcase-grid,
 #oshigoods .fan-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-items: stretch;
-  gap: clamp(18px, 2.5vw, 30px);
+  gap: clamp(16px, 2vw, 24px);
+  margin-top: 16px;
 }
+.showcase-grid,
+#oshigoods .fan-grid { grid-template-columns: minmax(0, 1fr); }
+#works .work-grid > a,
 .showcase-grid > .showcase-card {
   display: flex;
   flex-direction: column;
   gap: 12px;
   min-width: 0;
-  padding: 0 0 18px;
+  padding: 0;
 }
 .creator-site .showcase-grid .showcase-preview {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 16 / 9;
   object-fit: contain;
-  border: 1px solid var(--line);
   border-radius: 0;
-  background: var(--surface);
 }
-.creator-site #portfolio .showcase-grid .showcase-preview { aspect-ratio: 460 / 215; }
 .showcase-caption { overflow-wrap: anywhere; }
 .showcase-caption > p { margin-top: .35rem; }
-.creator-site #tab-works :is(.showcase-caption.heading-card, .showcase-caption > .heading-card, .fan-grid .heading-card, .goods-section .heading-card) {
+.creator-site #tab-works #portfolio .showcase-caption > .heading-card {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+#portfolio .showcase-caption > p { font-size: 1rem; line-height: 1.55; }
+.creator-site #tab-works :is(.fan-grid .heading-card, .goods-section .heading-card) {
   font-size: clamp(1.125rem, calc(1rem + .45vw), 1.375rem);
   line-height: 1.4;
-}
-.creator-site #tab-works #portfolio .showcase-caption > p {
-  font-size: var(--type-body);
-  line-height: 1.65;
 }
 @media (min-width: 640px) {
   .showcase-grid,
   #oshigoods .fan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+  .showcase-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 768px) {
   .cat-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1119,7 +1105,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
     container-type: inline-size;
   }
   #oshigoods .fan-grid .document-preview {
-    height: calc((100cqw - clamp(18px, 2.5vw, 30px)) * 215 / 920);
+    height: calc((100cqw - 2 * clamp(16px, 2vw, 24px)) * 3 / 16);
     padding: 0;
   }
   #oshigoods .fan-grid .heading-card { min-block-size: 2.8em; }
