@@ -1050,13 +1050,23 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   min-width: 0;
   padding: 0;
 }
+/* Round the actual artwork within a shared 16:9 preview row. */
+.showcase-grid > .showcase-card {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: 56.25cqw auto;
+  align-content: start;
+}
 .creator-site .showcase-grid .showcase-preview {
   display: block;
-  width: 100%;
+  place-self: center;
+  width: auto;
   height: auto;
-  aspect-ratio: 16 / 9;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
-  border-radius:var(--frame-radius);
+  border-radius: var(--frame-radius);
 }
 .showcase-caption { overflow-wrap: anywhere; }
 .showcase-caption > p { margin-top: .35rem; }
