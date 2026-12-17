@@ -597,7 +597,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .work-groups summary::after { content:'+'; position:absolute; right:10px; top:8px; color:var(--ink); font-family:'Inter',sans-serif; font-size:23px; font-weight:400; }
 .work-groups details[open] summary::after { content:'−'; }
 #works .work-grid {
-  max-width: 56rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 #works .game-poster {
@@ -654,19 +653,35 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .portfolio-card p { color:var(--muted); font-size:1rem; line-height:1.55; }
 #portfolio > .grid:first-of-type .portfolio-card,
 .goods-section > a {
-  display:block;
+  container-type:inline-size;
+  display:grid;
   padding:0;
+  width:100%;
+}
+@media (min-width: 768px) {
+  #portfolio > .grid:first-of-type .portfolio-card,
+  .goods-section > a { width:calc((100% - 1.5rem) / 2); }
+}
+#portfolio > .grid:first-of-type .portfolio-card::before,
+.goods-section > a::before {
+  content:'';
+  grid-area:1 / 1;
+  width:100%;
+  aspect-ratio:16 / 9;
 }
 #portfolio > .grid:first-of-type .document-preview,
 .goods-section .document-preview {
+  grid-area:1 / 1;
+  place-self:center;
+  width:auto;
   height:auto;
-  min-height:clamp(9rem, 20vw, 14rem);
-  aspect-ratio:21 / 5;
-  margin:0 0 .75rem;
+  max-width:100%;
+  max-height:56.25cqw;
+  margin:0;
   padding:0;
   border:0;
   border-radius:var(--frame-radius);
-  object-fit:cover;
+  object-fit:contain;
 }
 .portfolio-card.flex {
   display:flex;
@@ -695,14 +710,8 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   object-fit:contain;
   background:var(--surface);
 }
-.fan-grid a { display:block; min-width:0; padding:0; }
-#oshigoods .fan-grid .document-preview {
-  height:auto;
-  aspect-ratio:4 / 3;
-  padding:0;
-}
 .fan-grid p,.goods-section p {
-  margin:12px 0 0;
+  margin:0;
   color:var(--ink);
   text-align:center;
   font-size:16px;
@@ -713,7 +722,8 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   padding-top:32px;
   border-top:1px solid var(--line);
 }
-.goods-section p { margin-top:0; text-align:center; }
+.goods-section p { margin-top:.75rem; text-align:center; }
+#portfolio > .grid:first-of-type .portfolio-card h4 { margin-top:.75rem; }
 
 /* Contact is deliberately spare; the existing note remains prominent. */
 #contact { min-height:calc(100svh - 360px); padding-top:0; }
@@ -1051,19 +1061,26 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   padding: 0;
 }
 /* Round the actual artwork within a shared 16:9 preview row. */
-.showcase-grid > .showcase-card {
+.showcase-grid > .showcase-card,
+#oshigoods .fan-grid > a {
   container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-content: start;
+  gap: 12px;
+  min-width: 0;
+  padding: 0;
 }
-.showcase-grid > .showcase-card::before {
+.showcase-grid > .showcase-card::before,
+#oshigoods .fan-grid > a::before {
   content: '';
   grid-area: 1 / 1;
   width: 100%;
   aspect-ratio: 16 / 9;
 }
-.creator-site .showcase-grid .showcase-preview {
+.creator-site .showcase-grid .showcase-preview,
+.creator-site #oshigoods .fan-grid .document-preview {
+  padding: 0;
   display: block;
   grid-area: 1 / 1;
   place-self: center;
@@ -1098,14 +1115,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   .cat-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 900px) {
-  #oshigoods .fan-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    container-type: inline-size;
-  }
-  #oshigoods .fan-grid .document-preview {
-    height: calc((100cqw - 2 * clamp(16px, 2vw, 24px)) * 3 / 16);
-    padding: 0;
-  }
+  #oshigoods .fan-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #oshigoods .fan-grid .heading-card { min-block-size: 2.8em; }
 }
 
