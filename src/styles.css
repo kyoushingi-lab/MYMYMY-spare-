@@ -879,7 +879,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   .travel-section { margin-top:36px; }
   #me-basic iframe { height:320px; }
   .work-groups > div > .subsection-title { font-size:28px; }
-  .creator-site .document-preview { height:290px; }
   .creator-site .steam-cover { height:auto; }
   .portfolio-card.flex { align-items:flex-start; gap:14px; }
   .portfolio-card.flex > img { width:66px; height:66px; }
