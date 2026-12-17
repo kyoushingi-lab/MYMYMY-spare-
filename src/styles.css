@@ -1218,16 +1218,18 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 @media (min-width:1024px) {
   #tab-works .fan-grid { --result-row-card-width:min(262px, calc((100vw - 448px) / 4)); }
 }
-/* Match the main site's feature-banner height for the four fan previews. */
+/* Share the main site's feature-banner height across these previews. */
 @media (min-width:768px) {
-  #tab-works .fan-grid > a {
-    --fan-preview-height:clamp(14rem, calc((100vw - 2rem) * 5 / 21), 16.6667rem);
+  #tab-works {
+    --feature-preview-height:clamp(14rem, calc((100vw - 2rem) * 5 / 21), 16.6667rem);
   }
-  #tab-works .fan-grid > a::before {
-    height:var(--fan-preview-height);
+  #tab-works .fan-grid > a::before,
+  #portfolio > .grid:first-of-type .portfolio-card::before,
+  .goods-section > a::before {
+    height:var(--feature-preview-height);
     aspect-ratio:auto;
   }
   .creator-site #tab-works #oshigoods .fan-grid .document-preview {
-    max-height:var(--fan-preview-height);
+    max-height:var(--feature-preview-height);
   }
 }
