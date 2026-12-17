@@ -1055,16 +1055,22 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: 56.25cqw auto;
   align-content: start;
+}
+.showcase-grid > .showcase-card::before {
+  content: '';
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 16 / 9;
 }
 .creator-site .showcase-grid .showcase-preview {
   display: block;
+  grid-area: 1 / 1;
   place-self: center;
   width: auto;
   height: auto;
   max-width: 100%;
-  max-height: 100%;
+  max-height: 56.25cqw;
   object-fit: contain;
   border-radius: var(--frame-radius);
 }
