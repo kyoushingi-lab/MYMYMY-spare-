@@ -208,7 +208,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
 main,.site-footer { margin-left:280px; }
 
 /* The opening frame is typographic. The portrait is a signature, not a split hero. */
-#tab-home { --home-gutter:clamp(30px,5vw,84px); }
+#tab-home {
+  --home-gutter:clamp(30px,4vw,64px);
+  --home-poster-width:clamp(144px, min(16vw, 26svh), 336px);
+  --home-poster-gap:18px;
+}
 .hero-stage {
   position:relative;
   padding:clamp(24px,2.5vw,40px) var(--home-gutter) 20px;
@@ -220,8 +224,7 @@ main,.site-footer { margin-left:280px; }
   position:relative;
   display:block;
   width:100%;
-  max-width:1250px;
-  margin:auto;
+  margin:0;
 }
 .hero-copy h1 {
   width:max-content;
@@ -265,7 +268,12 @@ main,.site-footer { margin-left:280px; }
   padding:20px var(--home-gutter) 48px;
   background:var(--surface);
 }
-#home-projects > div { max-width:1600px; padding:0; }
+#home-projects > div {
+  /* Keep the viewport within one set of the six looping projects. */
+  max-width:calc(6 * (var(--home-poster-width) + var(--home-poster-gap)));
+  margin-inline:0 auto;
+  padding:0;
+}
 .section-title {
   display:block;
   margin:0 0 30px;
@@ -288,12 +296,12 @@ main,.site-footer { margin-left:280px; }
 }
 .projects-track {
   display:flex;
-  gap:18px;
+  gap:var(--home-poster-gap);
   width:max-content;
   will-change:transform;
 }
 .projects-card {
-  flex:0 0 clamp(144px, min(14vw, 26svh), 224px);
+  flex:0 0 var(--home-poster-width);
   min-width:0;
   margin:0;
 }
@@ -835,7 +843,11 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   .site-brand { font-size:20px; }
   .nav-controls { gap:8px; }
   .lang-btn { width:44px; min-width:44px; font-size:10px; }
-  #tab-home { --home-gutter:20px; }
+  #tab-home {
+    --home-gutter:20px;
+    --home-poster-width:clamp(112px, 40vw, 156px);
+    --home-poster-gap:12px;
+  }
   .hero-stage { padding:28px var(--home-gutter) 24px; }
   .hero-copy h1 {
     width:100%;
@@ -856,8 +868,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   }
   #home-projects { padding:24px var(--home-gutter) 44px; }
   #tab-home #home-projects .section-title { margin-bottom:24px; }
-  .projects-track { gap:12px; }
-  .projects-card { flex-basis:clamp(112px, 40vw, 156px); }
   .page-shell { padding:0 20px 65px; }
   .page-shell > section + section, .goods-section { margin-top:32px; padding-top:24px; }
   .page-shell > section:first-child > .section-title {
@@ -1095,7 +1105,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   .hero-details { margin-top: 0; }
   .hero-copy [data-i18n="hero.tagline"] { font-size: clamp(17px, 1.55vw, 22px); }
   .hero-copy [data-i18n="hero.roles"] { font-size: 15px; }
-  .projects-card { flex-basis: clamp(112px, 21svh, 148px); }
+  #tab-home { --home-poster-width:clamp(120px, 24svh, 164px); }
   .creator-site #tab-home .projects-card .p-2 > p:not(.project-title) {
     font-size: .8125rem;
     line-height: 1.45;
