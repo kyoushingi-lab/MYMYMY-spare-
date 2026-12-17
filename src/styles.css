@@ -675,15 +675,23 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 }
 .portfolio-card p { color:var(--muted); font-size:14px; line-height:1.75; }
 #portfolio .document-preview { height:clamp(280px,36vw,480px); margin-bottom:15px; }
-#portfolio > .grid:first-of-type .portfolio-card {
-  display:grid;
-  grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);
-  align-items:end;
-  column-gap:30px;
-  padding-bottom:26px;
-  border-bottom:1px solid var(--line);
+#portfolio > .grid:first-of-type .portfolio-card,
+.goods-section > a {
+  display:block;
+  padding:1rem;
+  border:1px solid var(--line);
+  border-radius:.75rem;
+  background:var(--surface);
 }
-#portfolio > .grid:first-of-type .document-preview { grid-row:1 / span 2; margin:0; }
+#portfolio > .grid:first-of-type .document-preview,
+.goods-section .document-preview {
+  height:14rem;
+  margin:0 0 .75rem;
+  padding:0;
+  border:0;
+  border-radius:.5rem;
+  object-fit:cover;
+}
 .portfolio-card.flex {
   display:flex;
   align-items:center;
@@ -718,7 +726,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 #oshigoods { padding-top:48px; }
 #oshigoods .subsection-title { margin-bottom:26px; font-size:clamp(29px,3.3vw,44px); }
 
-.fan-grid a,.goods-section > a {
+.fan-grid a {
   display:block;
   padding:0 0 22px;
   border-bottom:1px solid var(--line);
@@ -736,8 +744,7 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   font-weight:600;
 }
 .goods-section { margin-top:70px; }
-.goods-section > a { max-width:900px; }
-.goods-section .document-preview { height:auto; max-height:650px; }
+.goods-section p { margin-top:0; text-align:center; }
 
 /* Contact is deliberately spare; the existing note remains prominent. */
 #contact { min-height:calc(100svh - 360px); padding-top:0; }
@@ -932,14 +939,9 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   }
   .work-grid .game-poster { max-height:650px; }
   .creator-site .document-preview { height:290px; }
-  #portfolio > .grid:first-of-type .portfolio-card {
-    display:block;
-  }
-  #portfolio > .grid:first-of-type .document-preview { height:290px; margin-bottom:15px; }
   .creator-site .steam-cover { height:auto; }
   .portfolio-card.flex { align-items:flex-start; gap:14px; }
   .portfolio-card.flex > img { width:66px; height:66px; }
-  .goods-section .document-preview { height:auto; }
   #contact { min-height:calc(100svh - 270px); }
   #contact a { font-size:clamp(20px,5.1vw,30px); }
   #contact [data-i18n="contact.note"] { margin-top:20px; font-size:16px; }
@@ -1112,4 +1114,15 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 @media (min-width: 1400px) {
   #works .showcase-grid:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  #oshigoods .fan-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    container-type: inline-size;
+  }
+  #oshigoods .fan-grid .document-preview {
+    height: calc((100cqw - clamp(18px, 2.5vw, 30px)) * 215 / 920);
+    padding: 0;
+  }
+  #oshigoods .fan-grid .heading-card { min-block-size: 2.8em; }
 }
