@@ -658,10 +658,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   padding:0;
   width:100%;
 }
-@media (min-width: 768px) {
-  #portfolio > .grid:first-of-type .portfolio-card,
-  .goods-section > a { width:calc((100% - 1.5rem) / 2); }
-}
 #portfolio > .grid:first-of-type .portfolio-card::before,
 .goods-section > a::before {
   content:'';
@@ -1136,4 +1132,44 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
     font-size: .8125rem;
     line-height: 1.45;
   }
+}
+
+/* Share the actual preview dimensions across the reference and results grids. */
+.creator-site {
+  --result-card-width:100%;
+  --result-frame:color-mix(in srgb, var(--page), var(--line) 22%);
+}
+#tab-works .page-shell { max-width:2216px; }
+#kpop > div > .grid,
+#tab-works :is(.showcase-grid, .fan-grid, .work-grid) {
+  grid-template-columns:repeat(var(--result-columns, 1), minmax(0, var(--result-card-width)));
+}
+#tab-works .work-grid { --result-columns:2; }
+#kpop > div > .grid > a { padding-inline:0; }
+#kpop > div > .grid > a > img { display:block; width:100%; }
+#tab-works :is(.showcase-card, .fan-grid > a)::before,
+#portfolio > .grid:first-of-type .portfolio-card::before,
+.goods-section > a::before {
+  border-radius:var(--frame-radius);
+  background:var(--result-frame);
+}
+#works .game-poster { background:var(--result-frame); }
+#portfolio > .grid:first-of-type .portfolio-card,
+.goods-section > a { width:var(--result-card-width); }
+@media (min-width:640px) {
+  .creator-site { --result-card-width:calc((100vw - 80px) / 2); }
+  #tab-works :is(.showcase-grid, .fan-grid) { --result-columns:2; }
+}
+@media (min-width:768px) {
+  .creator-site { --result-card-width:calc((100vw - 144px) / 3); }
+  #kpop > div > .grid { --result-columns:2; }
+  #tab-works .work-grid { --result-columns:3; }
+}
+@media (min-width:900px) {
+  .creator-site { --result-card-width:calc((100vw - 168px) / 4); }
+  #tab-works .fan-grid { --result-columns:4; }
+}
+@media (min-width:1024px) {
+  .creator-site { --result-card-width:min(516px, calc((100vw - 448px) / 4)); }
+  #tab-works .showcase-grid { --result-columns:3; }
 }
