@@ -601,44 +601,48 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 .work-groups summary::-webkit-details-marker { display:none; }
 .work-groups summary::after { content:'+'; position:absolute; right:10px; top:8px; color:var(--ink); font-family:'Inter',sans-serif; font-size:23px; font-weight:400; }
 .work-groups details[open] summary::after { content:'−'; }
-.work-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:32px 26px;
-  margin-top:20px;
+#works :is(.work-grid, .showcase-grid) {
+  display: grid;
+  gap: clamp(16px, 2vw, 24px);
+  margin-top: 16px;
+  grid-template-columns: repeat(var(--work-columns, 1), minmax(0, 1fr));
 }
-.work-grid:has(.game-poster) { grid-template-columns:repeat(3,minmax(0,1fr)); }
-.work-grid > a {
-  display:block;
-  min-width:0;
-  padding:0;
-  border:0;
-  background:none;
+#works .work-grid { --work-columns: 2; }
+#works :is(.work-grid, .showcase-grid) > a {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 0;
 }
-.work-grid img {
-  display:block;
-  width:100%;
-  margin:0;
-  border:1px solid var(--line);
-  border-radius:0;
-  background:var(--surface);
+#works .game-poster {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--surface);
 }
-.work-grid .game-poster {
-  height:auto;
-  aspect-ratio:600/1138;
-  object-fit:contain;
+#works .showcase-grid .showcase-preview { aspect-ratio: 16 / 9; }
+.creator-site #tab-works #works .heading-card {
+  margin: 0;
+  padding: 0;
+  min-block-size: 2.8em;
+  color: var(--ink);
+  background: none;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
-.work-grid a > p {
-  margin:0;
-  padding:16px 0 0;
-  border-top:2px solid var(--ink);
-  margin-top:12px;
-  color:var(--ink);
-  background:none!important;
-  text-align:left;
-  font-size:17px;
-  font-weight:600;
-  line-height:1.55;
+@media (min-width: 640px) {
+  #works .showcase-grid { --work-columns: 2; }
+  #works .work-grid { --work-columns: 3; }
+}
+@media (min-width: 1024px) {
+  #works .showcase-grid { --work-columns: 3; }
+  #works .work-grid { --work-columns: 5; }
 }
 .creator-site .document-preview {
   display:block;
@@ -935,11 +939,6 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
   .travel-section { margin-top:62px; }
   #me-basic iframe { height:320px; }
   .work-groups > div > .subsection-title { font-size:28px; }
-  .work-grid,.work-grid:has(.game-poster) {
-    grid-template-columns:minmax(0,1fr);
-    gap:27px;
-  }
-  .work-grid .game-poster { max-height:650px; }
   .creator-site .document-preview { height:290px; }
   .creator-site .steam-cover { height:auto; }
   .portfolio-card.flex { align-items:flex-start; gap:14px; }
@@ -1113,9 +1112,6 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 @media (min-width: 768px) {
   .cat-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 1400px) {
-  #works .showcase-grid:has(> :nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 900px) {
   #oshigoods .fan-grid {
