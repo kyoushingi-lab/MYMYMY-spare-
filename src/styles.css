@@ -1140,9 +1140,21 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   --result-frame:color-mix(in srgb, var(--page), var(--line) 22%);
 }
 #tab-works .page-shell { max-width:2216px; }
-#kpop > .grid,
-#tab-works :is(.showcase-grid, .fan-grid, .work-grid) {
+#kpop > .grid {
   grid-template-columns:repeat(var(--result-columns, 1), minmax(0, var(--result-card-width)));
+}
+#tab-works :is(.showcase-grid, .fan-grid, .work-grid) {
+  --result-gap:clamp(16px, 2vw, 24px);
+  --result-columns:1;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:var(--result-gap);
+  max-width:calc(var(--result-columns) * var(--result-card-width) + (var(--result-columns) - 1) * var(--result-gap));
+  margin-inline:auto;
+}
+#tab-works :is(.showcase-grid, .fan-grid, .work-grid) > a {
+  flex:0 0 min(100%, var(--result-card-width));
 }
 #tab-works .work-grid { --result-columns:2; }
 #kpop > .grid > a { padding-inline:0; }
@@ -1155,7 +1167,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 #works .game-poster { background:var(--result-frame); }
 #portfolio > .grid:first-of-type .portfolio-card,
-.goods-section > a { width:var(--result-card-width); }
+.goods-section > a { width:var(--result-card-width); margin-inline:auto; }
 @media (min-width:640px) {
   .creator-site { --result-card-width:calc((100vw - 80px) / 2); }
   #tab-works :is(.showcase-grid, .fan-grid) { --result-columns:2; }
@@ -1167,12 +1179,11 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 @media (min-width:900px) {
   .creator-site { --result-card-width:calc((100vw - 168px) / 4); }
-  #tab-works .fan-grid { --result-columns:4; }
 }
 @media (min-width:1024px) {
   .creator-site { --result-card-width:min(516px, calc((100vw - 448px) / 4)); }
   #tab-works .showcase-grid { --result-columns:3; }
 }
 @media (max-width:639px) {
-  #tab-works .work-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  #tab-works .work-grid > a { flex-basis:calc((100% - var(--result-gap)) / 2); }
 }
