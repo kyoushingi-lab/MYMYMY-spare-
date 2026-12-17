@@ -1140,13 +1140,13 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   --result-frame:color-mix(in srgb, var(--page), var(--line) 22%);
 }
 #tab-works .page-shell { max-width:2216px; }
-#kpop > div > .grid,
+#kpop > .grid,
 #tab-works :is(.showcase-grid, .fan-grid, .work-grid) {
   grid-template-columns:repeat(var(--result-columns, 1), minmax(0, var(--result-card-width)));
 }
 #tab-works .work-grid { --result-columns:2; }
-#kpop > div > .grid > a { padding-inline:0; }
-#kpop > div > .grid > a > img { display:block; width:100%; }
+#kpop > .grid > a { padding-inline:0; }
+#kpop > .grid > a > img { display:block; width:100%; }
 #tab-works :is(.showcase-card, .fan-grid > a)::before,
 #portfolio > .grid:first-of-type .portfolio-card::before,
 .goods-section > a::before {
@@ -1162,7 +1162,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 @media (min-width:768px) {
   .creator-site { --result-card-width:calc((100vw - 144px) / 3); }
-  #kpop > div > .grid { --result-columns:2; }
+  #kpop > .grid { --result-columns:2; }
   #tab-works .work-grid { --result-columns:3; }
 }
 @media (min-width:900px) {
@@ -1172,4 +1172,7 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 @media (min-width:1024px) {
   .creator-site { --result-card-width:min(516px, calc((100vw - 448px) / 4)); }
   #tab-works .showcase-grid { --result-columns:3; }
+}
+@media (max-width:639px) {
+  #tab-works .work-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
 }
