@@ -1067,3 +1067,22 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
   }
   #oshigoods .fan-grid .heading-card { min-block-size: 2.8em; }
 }
+
+/* Keep the introduction and project row in view on short desktop windows. */
+@media (min-width: 1024px) and (max-height: 760px) {
+  .hero-copy {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(24px, 4vw, 64px);
+  }
+  .hero-copy h1 { font-size: clamp(92px, 10vw, 145px); }
+  .hero-details { margin-top: 0; }
+  .hero-copy [data-i18n="hero.tagline"] { font-size: clamp(17px, 1.55vw, 22px); }
+  .hero-copy [data-i18n="hero.roles"] { font-size: 15px; }
+  .projects-card { flex-basis: clamp(112px, 21svh, 148px); }
+  .creator-site #tab-home .projects-card .p-2 > p:not(.project-title) {
+    font-size: .8125rem;
+    line-height: 1.45;
+  }
+}
