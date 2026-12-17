@@ -685,7 +685,9 @@ a.card-basic:hover { border:0; box-shadow:none; opacity:.75; }
 }
 #portfolio > .grid:first-of-type .document-preview,
 .goods-section .document-preview {
-  height:14rem;
+  height:auto;
+  min-height:clamp(9rem, 20vw, 14rem);
+  aspect-ratio:21 / 5;
   margin:0 0 .75rem;
   padding:0;
   border:0;
