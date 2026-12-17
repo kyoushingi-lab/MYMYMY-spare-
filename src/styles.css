@@ -1233,3 +1233,12 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
     max-height:var(--feature-preview-height);
   }
 }
+
+@media (min-width:768px) {
+  html:lang(ja) #tab-home .hero-details { container-type:inline-size; }
+  html:lang(ja) #tab-home .hero-copy [data-i18n="hero.tagline"] {
+    max-width:none;
+    font-size:min(25px, 2.55cqw);
+    white-space:nowrap;
+  }
+}
