@@ -1145,18 +1145,22 @@ html:lang(ko) :is(.heading-section, .heading-subsection, .heading-cover, .headin
 }
 #tab-works :is(.showcase-grid, .fan-grid, .work-grid) {
   --result-gap:clamp(16px, 2vw, 24px);
+  --result-row-card-width:var(--result-card-width);
   --result-columns:1;
   display:flex;
   flex-wrap:wrap;
   justify-content:center;
   gap:var(--result-gap);
-  max-width:calc(var(--result-columns) * var(--result-card-width) + (var(--result-columns) - 1) * var(--result-gap));
+  max-width:calc(var(--result-columns) * var(--result-row-card-width) + (var(--result-columns) - 1) * var(--result-gap));
   margin-inline:auto;
 }
 #tab-works :is(.showcase-grid, .fan-grid, .work-grid) > a {
-  flex:0 0 min(100%, var(--result-card-width));
+  flex:0 0 min(100%, var(--result-row-card-width));
 }
-#tab-works .work-grid { --result-columns:2; }
+#tab-works .work-grid {
+  --result-columns:2;
+  --result-row-card-width:min(300px, var(--result-card-width));
+}
 #kpop > .grid > a { padding-inline:0; }
 #kpop > .grid > a > img { display:block; width:100%; }
 #tab-works :is(.showcase-card, .fan-grid > a)::before,
